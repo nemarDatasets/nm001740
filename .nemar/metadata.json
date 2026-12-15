@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Schrooten, Maarten": {},
+    "Vandenberghe, Rik": {},
+    "Peeters, Ronald": {},
+    "Dupont, Patrick": {
+      "orcid": "0000-0003-1980-2540",
+      "affiliations": [
+        {
+          "name": "Laboratory for cognitive neurology, KU Leuven, Leuven, Belgium"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.1507643",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fnins.2018.01009",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001740",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001740",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Quantitative analyses help in choosing between simultaneous versus separate EEG and fMRI",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.41 GB (101 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This derivative dataset contains preprocessed EEG recordings from 5 participants performing a visual grating orientation discrimination task. Data were acquired in four conditions: no MRI scanner present, simultaneous EEG-fMRI, outside the MRI room, and inside the scanner before fMRI acquisition. It supports comparison of EEG signal quality between simultaneous and separate EEG and fMRI acquisition.",
+  "methods_description": "EEG was recorded while participants judged whether a sinusoidal grating was rotated clockwise or counter-clockwise, following a symbolic cue and delay. Recordings were preprocessed in EEGLAB with event processing, epoch cropping, downsampling, bandpass filtering, and, for simultaneous sessions, gradient artifact removal and pulse artifact suppression.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "simultaneous EEG-fMRI"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+    },
+    {
+      "term": "gradient artifact removal"
+    },
+    {
+      "term": "visual orientation discrimination"
+    }
+  ],
+  "source_hash": "e2ec4249eabd5d644b6c5dcdeb9cf7e06cae4543bf23fbf58713d1e0c0452eba"
+}
