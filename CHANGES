@@ -1,0 +1,9 @@
+1.0.0 2026-12-15
+  - Initial BIDS conversion from Zenodo deposit 1507643.
+  - Converted 50 per-run EEGLAB recordings for 5 subjects
+    across 4 EEG-fMRI acquisition conditions (sessions).
+  - DatasetType: derivative (preprocessing chain: EVT/CRP/SMP/BPF/GRA/PAS applied upstream).
+  - Merged (MRG) and averaged (AVG) variants were not converted; they are further
+    derivatives of the per-run files included here.
+  - The fMRI component of the dataset (fMRI.zip from the same Zenodo deposit) was not
+    converted; fMRI data is not an accepted modality for this repository.

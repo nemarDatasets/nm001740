@@ -1,0 +1,33 @@
+{
+  "Name": "Quantitative analyses help in choosing between simultaneous versus separate EEG and fMRI",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "Authors": [
+    "Schrooten, Maarten",
+    "Vandenberghe, Rik",
+    "Peeters, Ronald",
+    "Dupont, Patrick"
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/1507643",
+      "DOI": "10.5281/zenodo.1507643",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3389/fnins.2018.01009"
+  ],
+  "EthicsApprovals": [
+    "Experiments were approved by the Ethics Committee of the University Hospitals Leuven (S51126 & S56814) and were performed according to the World Medical Association Declaration of Helsinki. All subjects provided written informed consent."
+  ],
+  "HowToAcknowledge": "Schrooten M, Vandenberghe R, Peeters R, Dupont P (2019) Quantitative Analyses Help in Choosing Between Simultaneous vs. Separate EEG and fMRI for Joint EEG and fMRI Analyses: Separatability, Temporal Synchronization, and Spatial Fidelity of Signals. Front Neurosci 12:1009. https://doi.org/10.3389/fnins.2018.01009",
+  "GeneratedBy": [
+    {
+      "Name": "EEGLAB preprocessing pipeline",
+      "Description": "EVT: event processing; CRP: epoch cropping; SMP: downsampling; BPF: bandpass filtering; GRA: gradient artifact removal (simult session only); PAS: pulse artifact suppression (simult session only). See paper Methods for details."
+    }
+  ]
+}
