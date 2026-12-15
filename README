@@ -52,15 +52,37 @@ was rotated clockwise or counter-clockwise. See Schrooten et al. (2017, 2019) fo
 
 ## Preprocessing
 
-This is a derivative dataset. The following preprocessing steps were applied upstream:
-- EVT: Event-related epoch segmentation
-- CRP: Epoch cropping to task-relevant windows
-- SMP: Downsampling
-- BPF: Bandpass filtering
-- GRA: Gradient artifact removal (ses-simult only)
-- PAS: Pulse artifact suppression (ses-simult only)
+This is a derivative dataset (DatasetType: derivative). EEGLAB preprocessing chain codes from upstream README.txt (read left to right in filename):
 
-Acquisition and deposited sampling rates are described in Schrooten et al. (2019).
+- EVT: event data completion
+- CRP: cropping unused data before and after the section of interest
+- SMP: downsampling
+- BPF: bandpass filtering
+- GRA: gradient artifact subtraction (ses-simult only)
+- PAS: pulse artifact subtraction (ses-simult only)
+- MRG: merging all 4 runs (not converted here)
+- AVG: re-referencing to average reference (not converted here)
+
+Across this BIDS tree, converted files include per-run recordings:
+- ses-nomri and ses-simult: R1-R4 = 4 runs each, processing varies: ses-nomri is EVT CRP SMP BPF, ses-simult is EVT GRA CRP SMP BPF PAS per upstream README.txt (see also files naming)
+- ses-outside and ses-intra: single file per subject, processing chain EVT SMP BPF only (gradient and pulse artifact steps N/A outside scanner)
+
+Sampling and filtering (per Schrooten et al. 2019, Front Neurosci Methods):
+- Acquisition: ses-simult and ses-intra/outside recorded with BrainAmp MR cap at 5,000 Hz sampling, hardware bandpass 0.016-250 Hz, 16-bit, with BrainVision Recorder, synchronized MR/EEG clocks, stored with FCz hardware reference; ses-nomri recorded separately (EEG only) stored with linked mastoid reference, no hardware bandpass.
+- Deposited/this BIDS converted: resampled to 500 Hz and bandpass filtered with 2nd-order IIR Butterworth 0.5-30 Hz as implemented in ERPLAB (per paper Methods). Sidecars confirm SamplingFrequency 500.0 Hz, SoftwareFilters n/a (filtering already applied upstream).
+
+## Events
+
+Task `gratingorientation`: symbolic cue (200 ms), delay (280 or 380 ms), greyscale sinusoidal grating (200 ms), response window 1,650 ms. Subjects judged clockwise vs anticlockwise relative to 45 deg reference.
+
+Event codes in `*_events.tsv` `trial_type` column:
+- Numeric codes 1-192 etc are trigger codes extracted from original BrainVision markers `S xxx` (Stimulus). Example: `S117`, `S111`, `S113` correspond to cue/stimulus types. `value` column shows alternate code.
+- `S  1` marker = task start (observed in vmrk).
+- `R128` = MRI volume trigger / Response marker (scanner sync) present in ses-simult recordings.
+- `QRS` = pulse/QRS detection from pulse artifact processing (ses-simult cardiac).
+- `__` and `boundary` = segment boundaries/impedance checks from preprocessing.
+For full mapping, see corresponding `*.vmrk` Marker file: each `MkN=Stimulus,Sxxx,position` line corresponds to an event onset. Onset/duration/sample as per BIDS events.
+Deposited events JSON sidecars now include Levels for trial_type explaining these codes.
 
 ## Ethics
 

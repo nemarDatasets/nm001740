@@ -1,0 +1,13 @@
+{
+  "dataset_id": "nm001740",
+  "Name": "Quantitative analyses help in choosing between simultaneous versus separate EEG and fMRI",
+  "subjects": 5,
+  "recordings": 100,
+  "modalities": [
+    "eeg"
+  ],
+  "validation_errors": 0,
+  "screen_status": "clean incomplete=false BrainVision 100/100",
+  "ethics": "Experiments were approved by the Ethics Committee of the University Hospitals Leuven (S51126 & S56814)",
+  "generated_on": "2026-12-15"
+}

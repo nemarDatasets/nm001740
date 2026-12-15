@@ -1,0 +1,14 @@
+*.eeg annex.largefiles=nothing
+*.edf annex.largefiles=nothing
+*.bdf annex.largefiles=nothing
+*.fif annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+*.set annex.largefiles=nothing
+*.fdt annex.largefiles=nothing
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+README* annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE annex.largefiles=nothing
+derivatives/neuralreport/** annex.largefiles=nothing
