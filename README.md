@@ -22,9 +22,9 @@ contains two ZIP archives: EEG.zip (this BIDS dataset, 6.8 GB) and fMRI.zip (not
 fMRI data is outside the scope of this repository). README.txt in the upstream deposit lists
 all files and their EEGLAB processing chain abbreviations.
 
-Converted files: 50 per-run EEGLAB recordings.
+Converted files: 50 per-run EEG recordings stored in BrainVision format (`.vhdr`/`.vmrk`/`.eeg`, converted from the upstream EEGLAB files): 5 subjects x 4 sessions (`ses-nomri`: 4 runs x 66 EEG channels; `ses-simult`: 4 runs x 64 EEG channels; `ses-outside`: 1 run x 64 EEG channels; `ses-intra`: 1 run x 64 EEG channels), all sampled at 500 Hz.
 Not converted: merged (MRG) and averaged (AVG) variants, which are further derivatives of
-the per-run files included here.
+the per-run files included here. No `sourcedata/` or `code/` directories are included in this repository.
 
 ## Subjects
 
