@@ -1,6 +1,8 @@
-1.0.1 2026-12-18
-  - Removed duplicate top-level README (kept README.md) to resolve MULTIPLE_README_FILES, clarified recording format/channel counts in README.md, and regenerated real derivatives/neuralreport/ via neural_report_qc.
+1.0.2	2026-12-20
+	- Documented the 10 task-rest recordings (eyes-open resting-state condition, per-subject durations, and ses-outside/ses-intra coverage) and BIDS file organization in README.md, and replaced the abridged LICENSE summary with full official CC-BY-4.0 legal text.
 
-1.0.0 2026-12-15
-  - Initial BIDS conversion from Zenodo deposit 1507643 (50 per-run EEGLAB recordings, 5 subjects, 4 sessions). Cured: corrected EVT/CRP definitions per upstream README.txt (EVT=event data completion, CRP=cropping unused continuous data before/after section of interest), detailed ses-outside/intra as EVT SMP BPF only, added sampling/filter statement (acq 5kHz 0.016-250Hz hardware, deposited resampled 500 Hz 0.5-30Hz Butterworth per paper), added event code key in README and events.json Levels (R128, QRS, S 1, boundary etc mapped), added LICENSE CC-BY-4.0, restored mandatory derivatives/neuralreport 4-file set, Version 1.0.0.
-  - Relabeled ses-intra and ses-outside recordings from task-gratingorientation to task-rest per 10.3389/fnins.2018.01009.
+1.0.1	2026-12-18
+	- Removed duplicate top-level README (kept README.md), clarified recording format and channel counts in README.md, and regenerated derivatives/neuralreport/.
+
+1.0.0	2026-12-15
+	- Initial BIDS conversion from Zenodo 1507643 (5 subjects, 4 sessions, 50 BrainVision EEG recordings at 500 Hz; ses-intra and ses-outside labeled task-rest, ses-nomri and ses-simult labeled task-gratingorientation).

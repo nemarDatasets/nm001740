@@ -50,6 +50,26 @@ a symbolic cue (200 ms), a delay (280 or 380 ms), a greyscale sinusoidal grating
 (200 ms), and a response window (1,650 ms). Subjects judged whether the indicated grating
 was rotated clockwise or counter-clockwise. See Schrooten et al. (2017, 2019) for details.
 
+## Resting-State Recordings (`task-rest`)
+
+In addition to the 40 visual grating orientation runs (`task-gratingorientation` in `ses-nomri` and `ses-simult`), the dataset contains **10 resting-state EEG recordings (`task-rest`)**—one per subject in `ses-outside` (outside the MRI scanner room) and one per subject in `ses-intra` (inside the MRI scanner bore prior to functional image acquisition):
+
+- **Subjects and sessions**: present for all 5 subjects (`sub-06`, `sub-08`, `sub-15`, `sub-17`, `sub-21`) in both `ses-outside` (5 recordings) and `ses-intra` (5 recordings), each with 64 EEG channels sampled at 500 Hz.
+- **Condition**: Quiet resting state with **eyes open**. As reported in Schrooten et al. (2019, *Front. Neurosci.* 12:1009, Methods), these fragments were recorded for live visual inspection of signal quality; participants were instructed to relax, keep their eyes open, and restrict eye movements.
+- **Durations** (not standardized; artifact-free continuous segments, median ~46 s, range 12.8-144.1 s):
+  - `sub-06`: `ses-outside` 36.78 s, `ses-intra` 76.64 s
+  - `sub-08`: `ses-outside` 100.22 s, `ses-intra` 144.06 s
+  - `sub-15`: `ses-outside` 46.10 s, `ses-intra` 12.82 s
+  - `sub-17`: `ses-outside` 46.82 s, `ses-intra` 87.68 s
+  - `sub-21`: `ses-outside` 38.76 s, `ses-intra` 31.52 s
+
+## File Organization
+
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README.md`
+- `sub-{06,08,15,17,21}/ses-{nomri,simult}/eeg/`: 4 runs each of `task-gratingorientation` BrainVision EEG recordings (`.vhdr`, `.vmrk`, `.eeg`) and BIDS sidecars
+- `sub-{06,08,15,17,21}/ses-{outside,intra}/eeg/`: 1 recording each of `task-rest` BrainVision EEG recordings (`.vhdr`, `.vmrk`, `.eeg`) and BIDS sidecars
+- `derivatives/`: NeuralReport QC outputs shipped with this release
+
 ## Preprocessing
 
 This is a derivative dataset (DatasetType: derivative). EEGLAB preprocessing chain codes from upstream README.txt (read left to right in filename):
