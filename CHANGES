@@ -1,3 +1,6 @@
+1.0.3	2026-12-20
+	- README.md: corrected the File Organization list to match the files on disk (root dotfiles, .nemar/ and .github/, session-level scans.tsv files, events and channels sidecars, the 4 derivatives/neuralreport/ files); corrected the Events section, where value (not trial_type) holds the BrainVision Stimulus code; stated the session count, recording count, channel counts and 500 Hz sampling rate in the Overview; fixed a cross-reference to the Preprocessing section; reworded the sentence on excluded upstream folders.
+
 1.0.2	2026-12-20
 	- Documented the 10 task-rest recordings (eyes-open resting-state condition, per-subject durations, and ses-outside/ses-intra coverage) and BIDS file organization in README.md, and replaced the abridged LICENSE summary with full official CC-BY-4.0 legal text.
 

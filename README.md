@@ -7,8 +7,12 @@ collected during a visual grating orientation discrimination task (Schrooten et 
 Participants were recorded in four distinct EEG-fMRI acquisition contexts, enabling comparison
 of signal quality across simultaneous EEG-fMRI and separate EEG/fMRI sessions.
 
+The 5 participants contribute 20 sessions (4 per participant) and 50 BrainVision EEG recordings:
+40 grating-orientation runs and 10 resting-state fragments. Recordings have 66 channels in
+`ses-nomri` and 64 channels in the other sessions, all sampled at 500 Hz.
+
 This is a derivative dataset. The EEG data were preprocessed using EEGLAB before deposit.
-Processing steps applied to the raw recordings are described in the Session section below
+Processing steps applied to the raw recordings are described in the Preprocessing section below
 and in the companion paper (doi:10.3389/fnins.2018.01009).
 
 Approximate total EEG recording time: 5.5 hours.
@@ -24,7 +28,7 @@ all files and their EEGLAB processing chain abbreviations.
 
 Converted files: 50 per-run EEG recordings stored in BrainVision format (`.vhdr`/`.vmrk`/`.eeg`, converted from the upstream EEGLAB files): 5 subjects x 4 sessions (`ses-nomri`: 4 runs x 66 EEG channels; `ses-simult`: 4 runs x 64 EEG channels; `ses-outside`: 1 run x 64 EEG channels; `ses-intra`: 1 run x 64 EEG channels), all sampled at 500 Hz.
 Not converted: merged (MRG) and averaged (AVG) variants, which are further derivatives of
-the per-run files included here. No `sourcedata/` or `code/` directories are included in this repository.
+the per-run files included here. No raw source data or analysis scripts are included in this repository.
 
 ## Subjects
 
@@ -65,10 +69,12 @@ In addition to the 40 visual grating orientation runs (`task-gratingorientation`
 
 ## File Organization
 
-- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README.md`
-- `sub-{06,08,15,17,21}/ses-{nomri,simult}/eeg/`: 4 runs each of `task-gratingorientation` BrainVision EEG recordings (`.vhdr`, `.vmrk`, `.eeg`) and BIDS sidecars
-- `sub-{06,08,15,17,21}/ses-{outside,intra}/eeg/`: 1 recording each of `task-rest` BrainVision EEG recordings (`.vhdr`, `.vmrk`, `.eeg`) and BIDS sidecars
-- `derivatives/`: NeuralReport QC outputs shipped with this release
+- Root: `README.md`, `CHANGES`, `LICENSE`, `dataset_description.json`, `participants.tsv`, `participants.json`
+- Root dotfiles and folders: `.bidsignore` (excludes `.nemar/` from BIDS validation), `.gitattributes`, `.gitignore`, `.github/` (repository CI workflows), `.nemar/` (NEMAR platform metadata, `metadata.json`)
+- `sub-{06,08,15,17,21}/ses-{nomri,simult}/`: `sub-XX_ses-YY_scans.tsv` (one per session, listing the EEG files with `acq_time`) and `eeg/` with 4 runs of `task-gratingorientation` per session. Each run has `_eeg.vhdr`, `_eeg.vmrk`, `_eeg.eeg`, `_eeg.json`, `_channels.tsv`, `_events.tsv` and `_events.json`.
+- `sub-{06,08,15,17,21}/ses-{outside,intra}/`: `sub-XX_ses-YY_scans.tsv` and `eeg/` with 1 `task-rest` recording per session (`_eeg.vhdr`, `_eeg.vmrk`, `_eeg.eeg`, `_eeg.json`, `_channels.tsv`). Only `sub-17` `ses-intra` also has `_events.tsv` and `_events.json`.
+- No subject-level `scans.tsv` files: scans files exist only at session level (20 files).
+- `derivatives/neuralreport/`: NeuralReport QC outputs shipped with this release: `README.md`, `dataset_description.json`, `summary.json`, `report.html`.
 
 ## Preprocessing
 
@@ -95,14 +101,13 @@ Sampling and filtering (per Schrooten et al. 2019, Front Neurosci Methods):
 
 Task `gratingorientation`: symbolic cue (200 ms), delay (280 or 380 ms), greyscale sinusoidal grating (200 ms), response window 1,650 ms. Subjects judged clockwise vs anticlockwise relative to 45 deg reference.
 
-Event codes in `*_events.tsv` `trial_type` column:
-- Numeric codes 1-192 etc are trigger codes extracted from original BrainVision markers `S xxx` (Stimulus). Example: `S117`, `S111`, `S113` correspond to cue/stimulus types. `value` column shows alternate code.
-- `S  1` marker = task start (observed in vmrk).
-- `R128` = MRI volume trigger / Response marker (scanner sync) present in ses-simult recordings.
-- `QRS` = pulse/QRS detection from pulse artifact processing (ses-simult cardiac).
-- `__` and `boundary` = segment boundaries/impedance checks from preprocessing.
-For full mapping, see corresponding `*.vmrk` Marker file: each `MkN=Stimulus,Sxxx,position` line corresponds to an event onset. Onset/duration/sample as per BIDS events.
-Deposited events JSON sidecars now include Levels for trial_type explaining these codes.
+Each `*_events.tsv` row has `onset`, `duration`, `sample`, `value` and `trial_type`:
+- `value` is the BrainVision Stimulus code of the matching marker (the `S` number in the `.vmrk` file, e.g. `S117`, `S111`, `S113`). It matches the `Stimulus,Sxxx` line of the corresponding `*.vmrk` marker in every gratingorientation run.
+- `sample` is the marker position minus one (0-based sample index), so `onset` = `sample` / 500 s.
+- `trial_type` is a separate label with values 1–255, plus non-numeric labels. It does not reproduce the `value` codes, so do not use `trial_type` to look up a stimulus. Use `value` with the `.vmrk` marker list.
+- Non-numeric labels: `R128` and `QRS` occur in all 20 ses-simult runs. `S  1` (task start marker) occurs in the `sub-17` `ses-intra` rest file. `boundary` occurs in one ses-simult file (`sub-17`), `__` in one ses-nomri file (`sub-17`), and `0, Impedance` in one ses-nomri file (`sub-21`).
+- Each `MkN=Stimulus,Sxxx,position` line in a `*.vmrk` file is one event; the `sample` column gives its onset.
+The `trial_type` Levels in the events JSON sidecars say that numeric labels correspond to BrainVision `S` markers. The data does not support that mapping (see above), so rely on `value`.
 
 ## Ethics
 
