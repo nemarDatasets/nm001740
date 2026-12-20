@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Quantitative analyses help in choosing between simultaneous versus separate EEG and fMRI",
-  "description": "A BIDS-formatted derivative dataset of preprocessed EEG from 5 participants performing a visual grating orientation discrimination task. Each participant was recorded in four acquisition contexts: EEG only without an MRI scanner, simultaneous EEG-fMRI, EEG outside the MRI room, and EEG inside the scanner before fMRI acquisition. The dataset supports comparing signal quality and artifact levels between simultaneous and separate EEG and fMRI acquisition.",
-  "methods_description": "EEG was recorded with a BrainAmp MR cap at 5,000 Hz using BrainVision Recorder, with 64 channels in the scanner sessions and 66 in the no-MRI session. Data were preprocessed in EEGLAB/ERPLAB: event completion, cropping, downsampling to 500 Hz, and 0.5-30 Hz Butterworth bandpass filtering. Gradient and pulse artifact subtraction were applied to the simultaneous EEG-fMRI session only.",
+  "description": "A derivative BIDS dataset of preprocessed EEG recordings from 5 participants performing a visual grating orientation discrimination task. Data were acquired in four contexts: EEG only without MRI, simultaneous EEG-fMRI, EEG outside the scanner room, and EEG inside the scanner before fMRI acquisition. The dataset enables comparison of EEG signal quality, temporal synchronization and spatial fidelity between simultaneous and separate EEG and fMRI acquisitions.",
+  "methods_description": "EEG was recorded with a BrainAmp MR cap (64 channels) at 5,000 Hz during simultaneous and in-scanner sessions, with a separate EEG-only session. Data were preprocessed in EEGLAB/ERPLAB, including event completion, cropping, downsampling to 500 Hz, 0.5-30 Hz Butterworth bandpass filtering, and gradient and pulse artifact subtraction for simultaneous recordings. Participants performed a cued visual grating orientation discrimination task, plus short eyes-open resting-state recordings.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,10 +37,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     },
     {
-      "term": "artifact removal"
+      "term": "gradient artifact removal"
     },
     {
-      "term": "visual orientation discrimination"
+      "term": "orientation discrimination"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e28c87f7f211084046efb24bc9b0741bfbfe16739e3d3e9eff6b55824e798e79"
+  "source_hash": "d64fb134785114300d058bade1cc847080878c911a39d331008bbd2df2be75b7"
 }
