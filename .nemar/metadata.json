@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Quantitative analyses help in choosing between simultaneous versus separate EEG and fMRI",
-  "description": "A derivative BIDS dataset of preprocessed EEG recordings from 5 participants performing a visual grating orientation discrimination task. Data were acquired in four contexts: EEG only without MRI, simultaneous EEG-fMRI, EEG outside the scanner room, and EEG inside the scanner before fMRI acquisition. The dataset enables comparison of EEG signal quality, temporal synchronization and spatial fidelity between simultaneous and separate EEG and fMRI acquisitions.",
-  "methods_description": "EEG was recorded with a BrainAmp MR cap (64 channels) at 5,000 Hz during simultaneous and in-scanner sessions, with a separate EEG-only session. Data were preprocessed in EEGLAB/ERPLAB, including event completion, cropping, downsampling to 500 Hz, 0.5-30 Hz Butterworth bandpass filtering, and gradient and pulse artifact subtraction for simultaneous recordings. Participants performed a cued visual grating orientation discrimination task, plus short eyes-open resting-state recordings.",
+  "description": "Preprocessed EEG recordings from 5 participants performing a visual grating orientation discrimination task, acquired in four contexts: EEG only without MRI, simultaneous EEG-fMRI, EEG outside the MRI room, and EEG inside the scanner before fMRI acquisition. The dataset also includes short eyes-open resting-state recordings. It supports quantitative comparison of signal quality, temporal synchronization, and spatial fidelity between simultaneous and separate EEG and fMRI acquisition. This is a BIDS derivative of a Zenodo deposit, preprocessed with EEGLAB.",
+  "methods_description": "EEG was recorded with a BrainAmp MR cap at 5,000 Hz with BrainVision Recorder. Preprocessing in EEGLAB/ERPLAB included event completion, cropping, downsampling to 500 Hz, 0.5-30 Hz Butterworth bandpass filtering, and gradient and pulse artifact subtraction for simultaneous EEG-fMRI sessions. Participants performed a cued visual grating orientation discrimination task, judging clockwise versus counter-clockwise rotation.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,10 +37,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     },
     {
-      "term": "gradient artifact removal"
+      "term": "gradient artifact"
     },
     {
-      "term": "orientation discrimination"
+      "term": "visual orientation discrimination"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d64fb134785114300d058bade1cc847080878c911a39d331008bbd2df2be75b7"
+  "source_hash": "08bed2a555bfbb23b3e68d9f5e0653de374fa5491b8d63914ed4a1e729344bd9"
 }
