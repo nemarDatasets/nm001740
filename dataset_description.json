@@ -29,5 +29,6 @@
       "Name": "EEGLAB preprocessing pipeline",
       "Description": "EVT: event processing; CRP: epoch cropping; SMP: downsampling; BPF: bandpass filtering; GRA: gradient artifact removal (simult session only); PAS: pulse artifact suppression (simult session only). See paper Methods for details."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001740"
 }
