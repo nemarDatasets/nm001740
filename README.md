@@ -101,13 +101,12 @@ Sampling and filtering (per Schrooten et al. 2019, Front Neurosci Methods):
 
 Task `gratingorientation`: symbolic cue (200 ms), delay (280 or 380 ms), greyscale sinusoidal grating (200 ms), response window 1,650 ms. Subjects judged clockwise vs anticlockwise relative to 45 deg reference.
 
-Each `*_events.tsv` row has `onset`, `duration`, `sample`, `value` and `trial_type`:
-- `value` is the BrainVision Stimulus code of the matching marker (the `S` number in the `.vmrk` file, e.g. `S117`, `S111`, `S113`). It matches the `Stimulus,Sxxx` line of the corresponding `*.vmrk` marker in every gratingorientation run.
+Each `*_events.tsv` row has `onset`, `duration`, `trial_type`, `value` and `sample`:
+- `value` and `trial_type` both hold the BrainVision Stimulus code of the matching marker: the integer `Sxxx` in the `Stimulus,Sxxx` line of the corresponding `*.vmrk` file (e.g. `S117` is `117`, `S111` is `111`). In every row `trial_type` equals `value` as a string, and the sequence of codes matches the order of `Stimulus,Sxxx` markers in each run's `*_eeg.vmrk`.
+- The codes observed in these files span 1–201. Codes 202–255 are listed in the `trial_type` Levels of the events JSON sidecars but do not occur in any file.
+- `199` is the BCG `QRS` pulse-detection marker in ses-simult runs, and `200` is the MRI `R128` volume trigger in ses-simult runs. Both codes also occur in a few ses-nomri rows. Code `201` occurs in two rows.
 - `sample` is the marker position minus one (0-based sample index), so `onset` = `sample` / 500 s.
-- `trial_type` is a separate label with values 1–255, plus non-numeric labels. It does not reproduce the `value` codes, so do not use `trial_type` to look up a stimulus. Use `value` with the `.vmrk` marker list.
-- Non-numeric labels: `R128` and `QRS` occur in all 20 ses-simult runs. `S  1` (task start marker) occurs in the `sub-17` `ses-intra` rest file. `boundary` occurs in one ses-simult file (`sub-17`), `__` in one ses-nomri file (`sub-17`), and `0, Impedance` in one ses-nomri file (`sub-21`).
 - Each `MkN=Stimulus,Sxxx,position` line in a `*.vmrk` file is one event; the `sample` column gives its onset.
-The `trial_type` Levels in the events JSON sidecars say that numeric labels correspond to BrainVision `S` markers. The data does not support that mapping (see above), so rely on `value`.
 
 ## Ethics
 

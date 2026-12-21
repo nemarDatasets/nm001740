@@ -1,3 +1,9 @@
+1.0.4	2026-12-21
+	- *_events.tsv (all 41 files): trial_type now holds the BrainVision .vmrk Stimulus,Sxxx integer code, identical to value (str(int(value))), replacing the earlier per-file alphabetical index. Codes in the 39,287 rows are 1-201; no non-numeric labels remain (the former R128, QRS, S  1, boundary, __ and 0, Impedance labels are now the numeric codes 200, 199, 1, 201, 199 and 1).
+	- *_events.json (all 41 files): trial_type.Levels keeps numeric keys only and drops the stale non-numeric keys; 199 and 200 are described as the BCG QRS and MRI R128 markers in ses-simult.
+	- README.md: Events section states that value and trial_type both carry the .vmrk Stimulus code, and removes the earlier note that trial_type does not reproduce value.
+	- dataset_description.json: Version 1.0.4.
+
 1.0.3	2026-12-20
 	- README.md: corrected the File Organization list to match the files on disk (root dotfiles, .nemar/ and .github/, session-level scans.tsv files, events and channels sidecars, the 4 derivatives/neuralreport/ files); corrected the Events section, where value (not trial_type) holds the BrainVision Stimulus code; stated the session count, recording count, channel counts and 500 Hz sampling rate in the Overview; fixed a cross-reference to the Preprocessing section; reworded the sentence on excluded upstream folders.
 

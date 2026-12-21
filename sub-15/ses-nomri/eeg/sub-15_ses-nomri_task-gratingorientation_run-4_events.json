@@ -115,7 +115,6 @@
       "97": "Numeric trigger code 97 corresponding to BrainVision marker S97 (or S 97) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
       "98": "Numeric trigger code 98 corresponding to BrainVision marker S98 (or S 98) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
       "99": "Numeric trigger code 99 corresponding to BrainVision marker S99 (or S 99) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
-      "__": "Segment boundary / impedance marker (EEGLAB preprocessing)",
       "100": "Numeric trigger code 100 corresponding to BrainVision marker S100 (or S 100) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
       "101": "Numeric trigger code 101 corresponding to BrainVision marker S101 (or S 101) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
       "102": "Numeric trigger code 102 corresponding to BrainVision marker S102 (or S 102) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
@@ -215,8 +214,8 @@
       "196": "Numeric trigger code 196 corresponding to BrainVision marker S196 (or S 196) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
       "197": "Numeric trigger code 197 corresponding to BrainVision marker S197 (or S 197) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
       "198": "Numeric trigger code 198 corresponding to BrainVision marker S198 (or S 198) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
-      "199": "Numeric trigger code 199 corresponding to BrainVision marker S199 (or S 199) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
-      "200": "Numeric trigger code 200 corresponding to BrainVision marker S200 (or S 200) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
+      "199": "Numeric trigger code 199 corresponding to BrainVision marker S199 (or S 199) in the .vmrk file. In ses-simult runs this is the BCG QRS pulse-detection marker; it also occurs in a few ses-nomri rows. Task description: grating orientation task (cue 200 ms, delay 280/380 ms, grating 200 ms, response 1650 ms).",
+      "200": "Numeric trigger code 200 corresponding to BrainVision marker S200 (or S 200) in the .vmrk file. In ses-simult runs this is the MRI volume trigger (R128); it also occurs in a few ses-nomri rows. Task description: grating orientation task (cue 200 ms, delay 280/380 ms, grating 200 ms, response 1650 ms).",
       "201": "Numeric trigger code 201 corresponding to BrainVision marker S201 (or S 201) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
       "241": "Numeric trigger code 241 corresponding to BrainVision marker S241 (or S 241) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
       "242": "Numeric trigger code 242 corresponding to BrainVision marker S242 (or S 242) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
@@ -224,14 +223,7 @@
       "244": "Numeric trigger code 244 corresponding to BrainVision marker S244 (or S 244) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
       "245": "Numeric trigger code 245 corresponding to BrainVision marker S245 (or S 245) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
       "254": "Numeric trigger code 254 corresponding to BrainVision marker S254 (or S 254) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
-      "255": "Numeric trigger code 255 corresponding to BrainVision marker S255 (or S 255) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)",
-      "QRS": "QRS/pulse detection marker from pulse artifact processing",
-      "241 ": "Event code 241  from original BrainVision marker file",
-      "255 ": "Event code 255  from original BrainVision marker file",
-      "R128": "MRI volume trigger / Response marker (scanner sync) - ses-simult",
-      "S  1": "Task start marker S1",
-      "boundary": "Boundary marker indicating data segment edge/artifact rejection",
-      "0, Impedance": "Impedance check marker"
+      "255": "Numeric trigger code 255 corresponding to BrainVision marker S255 (or S 255) - symbolic cue/stimulus/response depending on value; see .vmrk for Stimulus,Sxxx mapping and task description (grating orientation task: cue 200ms, delay 280/380ms, grating 200ms, response 1650ms)"
     },
     "LongName": "Event type / marker code"
   }
