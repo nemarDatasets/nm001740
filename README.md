@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001740-blue)](https://doi.org/10.82901/nemar.nm001740)
+
 # Quantitative analyses help in choosing between simultaneous versus separate EEG and fMRI
 
 ## Overview
