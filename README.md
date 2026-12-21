@@ -127,6 +127,6 @@ Choosing Between Simultaneous vs. Separate EEG and fMRI for Joint EEG and fMRI A
 Separatability, Temporal Synchronization, and Spatial Fidelity of Signals.
 Front Neurosci 12:1009. https://doi.org/10.3389/fnins.2018.01009
 
-Data deposit: Schrooten M, Vandenberghe R, Peeters R, Dupont P (2019). Quantitative analyses
+Data deposit: Schrooten M, Vandenberghe R, Peeters R, Dupont P (2018). Quantitative analyses
 help in choosing between simultaneous versus separate EEG and fMRI. Zenodo.
 https://doi.org/10.5281/zenodo.1507643
