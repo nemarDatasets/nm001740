@@ -12,6 +12,7 @@
 
 1.0.1	2026-12-18
 	- Removed duplicate top-level README (kept README.md), clarified recording format and channel counts in README.md, and regenerated derivatives/neuralreport/.
+	- Relabeled the 10 ses-intra and ses-outside recordings from task-gratingorientation to task-rest per doi:10.3389/fnins.2018.01009.
 
 1.0.0	2026-12-15
-	- Initial BIDS conversion from Zenodo 1507643 (5 subjects, 4 sessions, 50 BrainVision EEG recordings at 500 Hz; ses-intra and ses-outside labeled task-rest, ses-nomri and ses-simult labeled task-gratingorientation).
+	- Initial BIDS conversion from Zenodo 1507643 (5 subjects, 4 sessions, 50 BrainVision EEG recordings at 500 Hz; all recordings, including the single ses-intra and ses-outside recordings, labeled task-gratingorientation).
