@@ -3,6 +3,7 @@
 	- *_events.json (all 41 files): trial_type.Levels keeps numeric keys only and drops the stale non-numeric keys; 199 and 200 are described as the BCG QRS and MRI R128 markers in ses-simult.
 	- README.md: Events section states that value and trial_type both carry the .vmrk Stimulus code, and removes the earlier note that trial_type does not reproduce value.
 	- dataset_description.json: Version 1.0.4.
+	- 2026-12-21 (NEMAR administrator edit): README.md Events names the extra trial_type Levels codes (241-245, 254, 255) instead of 202-255; README.md Citation gives the Zenodo deposit year as 2018 (record publication date 2018-11-25); CHANGES 1.0.0 states that all recordings were labeled task-gratingorientation at that release, and 1.0.1 records the task-rest relabel of ses-intra and ses-outside.
 
 1.0.3	2026-12-20
 	- README.md: corrected the File Organization list to match the files on disk (root dotfiles, .nemar/ and .github/, session-level scans.tsv files, events and channels sidecars, the 4 derivatives/neuralreport/ files); corrected the Events section, where value (not trial_type) holds the BrainVision Stimulus code; stated the session count, recording count, channel counts and 500 Hz sampling rate in the Overview; fixed a cross-reference to the Preprocessing section; reworded the sentence on excluded upstream folders.
