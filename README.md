@@ -103,7 +103,7 @@ Task `gratingorientation`: symbolic cue (200 ms), delay (280 or 380 ms), greysca
 
 Each `*_events.tsv` row has `onset`, `duration`, `trial_type`, `value` and `sample`:
 - `value` and `trial_type` both hold the BrainVision Stimulus code of the matching marker: the integer `Sxxx` in the `Stimulus,Sxxx` line of the corresponding `*.vmrk` file (e.g. `S117` is `117`, `S111` is `111`). In every row `trial_type` equals `value` as a string, and the sequence of codes matches the order of `Stimulus,Sxxx` markers in each run's `*_eeg.vmrk`.
-- The codes observed in these files span 1–201. Codes 202–255 are listed in the `trial_type` Levels of the events JSON sidecars but do not occur in any file.
+- The codes observed in these files span 1–201. The `trial_type` Levels of the events JSON sidecars also list codes 241–245, 254 and 255, which do not occur in any file.
 - `199` is the BCG `QRS` pulse-detection marker in ses-simult runs, and `200` is the MRI `R128` volume trigger in ses-simult runs. Both codes also occur in a few ses-nomri rows. Code `201` occurs in two rows.
 - `sample` is the marker position minus one (0-based sample index), so `onset` = `sample` / 500 s.
 - Each `MkN=Stimulus,Sxxx,position` line in a `*.vmrk` file is one event; the `sample` column gives its onset.
