@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Quantitative analyses help in choosing between simultaneous versus separate EEG and fMRI",
-  "description": "A derivative EEG dataset of preprocessed recordings from five participants performing a visual grating orientation discrimination task, plus short resting-state fragments. Each participant was recorded in four acquisition contexts: EEG only with no MRI, simultaneous EEG-fMRI, EEG outside the MRI room, and EEG inside the scanner before fMRI acquisition. The dataset supports quantitative comparison of signal quality, temporal synchronization and spatial fidelity between simultaneous and separate EEG and fMRI acquisitions.",
-  "methods_description": "EEG was recorded with a BrainAmp MR cap at 5,000 Hz using BrainVision Recorder. Recordings were preprocessed in EEGLAB/ERPLAB with event completion, cropping, downsampling to 500 Hz, and 0.5-30 Hz Butterworth bandpass filtering. Gradient and pulse artifact subtraction were applied to the simultaneous EEG-fMRI session only. Participants performed a cued grating orientation discrimination task (clockwise vs counter-clockwise). Resting-state fragments were recorded with eyes open.",
+  "description": "This derivative dataset contains preprocessed EEG recordings from 5 participants performing a visual grating orientation discrimination task, plus short resting-state fragments. Data were acquired in four contexts (EEG only without MRI, simultaneous EEG-fMRI, EEG outside the scanner room, and EEG inside the scanner before fMRI acquisition) to compare signal quality between simultaneous and separate EEG and fMRI acquisitions. Recordings were preprocessed in EEGLAB, including gradient and pulse artifact removal for simultaneous sessions.",
+  "methods_description": "EEG was recorded with a 64-channel BrainAmp MR cap at 5,000 Hz using BrainVision Recorder (the EEG-only session used 66 channels). Data were resampled to 500 Hz and bandpass filtered at 0.5-30 Hz with a 2nd-order Butterworth filter in ERPLAB. Gradient and pulse artifact subtraction was applied to simultaneous EEG-fMRI sessions. Participants performed a cued visual grating orientation discrimination task (clockwise vs counter-clockwise) and also had brief eyes-open resting recordings.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,23 +27,20 @@
       "term": "simultaneous EEG-fMRI"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
       "term": "Magnetic Resonance Imaging",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     },
     {
-      "term": "visual orientation discrimination"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "gradient artifact removal"
     },
     {
-      "term": "resting state"
+      "term": "orientation discrimination"
     }
   ],
   "related_identifiers": [
@@ -86,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a7d0b5df05495d1542794233bd1efc3f9411092ac51d190ff9e8d97c479d5a9e"
+  "source_hash": "7bbab5b402a9751129234df1f37c7a14410585562474c791792a35ce03a8c08d"
 }
