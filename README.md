@@ -110,6 +110,16 @@ Each `*_events.tsv` row has `onset`, `duration`, `trial_type`, `value` and `samp
 - `sample` is the marker position minus one (0-based sample index), so `onset` = `sample` / 500 s.
 - Each `MkN=Stimulus,Sxxx,position` line in a `*.vmrk` file is one event; the `sample` column gives its onset.
 
+## Event values from the source .set files (added in 1.0.5)
+
+The rows of each `*_events.tsv` are the events of the run's source EEGLAB `.set` file (`EEG.zip` of doi:10.5281/zenodo.1507643), in order:
+
+- `value`: the event type (`EEG.event.type`), with the trailing space of `241 ` and `255 ` removed (14 events). Numeric types equal the event's `byteCode`.
+- `trial_type`: `cue`, `stimulus` or `response` where the event has `isCue`, `isStimulus` or `isResponse` set. Other events keep their type: `241`, `242`, `QRS`, `R128`, once each `boundary`, `__` and `0, Impedance`, and `S  1` in `sub-17` `ses-intra`.
+- In the 40 `task-gratingorientation` runs, five more columns from the other `.set` flags: `cue` (left, right or central), `target`, `single_double`, `csi` and `dimming`. `*_events.json` names the flag behind each level.
+
+The Events section above describes the codes of 1.0.4, where `value` and `trial_type` were the rank of the event's type among the run's event types sorted as text, so a code stood for different events in different runs: `113` was the left cue (type `243`) in 912 `ses-nomri` rows and the right cue (`244`) in all 960 `ses-simult` rows. The `Stimulus,Sxxx` markers of the `*.vmrk` files still hold these ranks. Evidence: `code/receipts/2026-12-30_event-values.md`.
+
 ## Ethics
 
 Experiments were approved by the Ethics Committee of the University Hospitals Leuven

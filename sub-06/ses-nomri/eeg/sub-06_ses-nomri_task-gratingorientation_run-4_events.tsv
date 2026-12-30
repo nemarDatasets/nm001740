@@ -1,588 +1,588 @@
-onset	duration	trial_type	value	sample
-1.0	0.0	117	117	500
-1.004	0.0	111	111	502
-4.172	0.0	115	115	2086
-4.67	0.0	8	8	2335
-5.92	0.0	118	118	2960
-6.486	0.0	113	113	3243
-7.086	0.0	128	128	3543
-7.988	0.0	118	118	3994
-8.918	0.0	113	113	4459
-9.42	0.0	156	156	4710
-10.188	0.0	117	117	5094
-11.252	0.0	115	115	5626
-11.852	0.0	36	36	5926
-12.53	0.0	118	118	6265
-13.686	0.0	114	114	6843
-14.186	0.0	155	155	7093
-14.836	0.0	118	118	7418
-15.044	0.0	118	118	7522
-16.018	0.0	115	115	8009
-16.618	0.0	48	48	8309
-17.644	0.0	118	118	8822
-18.452	0.0	113	113	9226
-18.95	0.0	57	57	9475
-19.786	0.0	117	117	9893
-20.766	0.0	115	115	10383
-21.368	0.0	78	78	10684
-22.464	0.0	117	117	11232
-23.2	0.0	114	114	11600
-23.7	0.0	161	161	11850
-24.54	0.0	117	117	12270
-25.532	0.0	115	115	12766
-26.132	0.0	81	81	13066
-26.942	0.0	118	118	13471
-27.964	0.0	115	115	13982
-28.564	0.0	37	37	14282
-29.438	0.0	117	117	14719
-30.398	0.0	115	115	15199
-30.996	0.0	47	47	15498
-31.764	0.0	118	118	15882
-32.83	0.0	113	113	16415
-33.43	0.0	130	130	16715
-34.188	0.0	118	118	17094
-35.262	0.0	115	115	17631
-35.762	0.0	59	59	17881
-37.118	0.0	117	117	18559
-37.58	0.0	114	114	18790
-38.078	0.0	149	149	19039
-38.868	0.0	117	117	19434
-39.91	0.0	115	115	19955
-40.41	0.0	71	71	20205
-41.506	0.0	118	118	20753
-42.244	0.0	115	115	21122
-42.744	0.0	77	77	21372
-43.686	0.0	118	118	21843
-44.578	0.0	115	115	22289
-45.076	0.0	6	6	22538
-45.79	0.0	117	117	22895
-46.91	0.0	115	115	23455
-47.41	0.0	56	56	23705
-48.754	0.0	117	117	24377
-49.242	0.0	113	113	24621
-49.742	0.0	79	79	24871
-50.46	0.0	117	117	25230
-51.556	0.0	114	114	25778
-52.056	0.0	157	157	26028
-52.728	0.0	118	118	26364
-53.89	0.0	114	114	26945
-54.39	0.0	154	154	27195
-55.294	0.0	118	118	27647
-56.224	0.0	115	115	28112
-56.822	0.0	26	26	28411
-57.48	0.0	117	117	28740
-58.656	0.0	113	113	29328
-59.256	0.0	131	131	29628
-59.884	0.0	117	117	29942
-61.088	0.0	115	115	30544
-61.688	0.0	38	38	30844
-62.518	0.0	118	118	31259
-63.522	0.0	115	115	31761
-64.022	0.0	60	60	32011
-64.988	0.0	117	117	32494
-65.854	0.0	113	113	32927
-66.454	0.0	120	120	33227
-67.03	0.0	117	117	33515
-68.27	0.0	114	114	34135
-68.77	0.0	166	166	34385
-69.666	0.0	118	118	34833
-70.602	0.0	115	115	35301
-71.102	0.0	66	66	35551
-72.168	0.0	118	118	36084
-72.936	0.0	113	113	36468
-73.436	0.0	123	123	36718
-74.038	0.0	117	117	37019
-75.268	0.0	114	114	37634
-75.868	0.0	193	193	37934
-76.568	0.0	118	118	38284
-77.702	0.0	115	115	38851
-78.2	0.0	16	16	39100
-79.432	0.0	118	118	39716
-80.034	0.0	113	113	40017
-80.534	0.0	134	134	40267
-81.152	0.0	117	117	40576
-82.35	0.0	113	113	41175
-82.85	0.0	107	107	41425
-83.676	0.0	118	118	41838
-84.68	0.0	115	115	42340
-85.182	0.0	7	7	42591
-86.288	0.0	118	118	43144
-87.014	0.0	114	114	43507
-87.514	0.0	158	158	43757
-88.118	0.0	117	117	44059
-89.348	0.0	115	115	44674
-89.948	0.0	85	85	44974
-91.326	0.0	118	118	45663
-91.78	0.0	115	115	45890
-92.38	0.0	40	40	46190
-93.354	0.0	118	118	46677
-93.362	0.0	118	118	46681
-94.212	0.0	115	115	47106
-94.712	0.0	12	12	47356
-95.772	0.0	117	117	47886
-96.528	0.0	114	114	48264
-97.128	0.0	190	190	48564
-98.042	0.0	117	117	49021
-98.96	0.0	114	114	49480
-99.56	0.0	183	183	49780
-100.86	0.0	117	117	50430
-101.394	0.0	113	113	50697
-101.994	0.0	116	116	50997
-102.672	0.0	117	117	51336
-103.826	0.0	115	115	51913
-104.426	0.0	102	102	52213
-105.15	0.0	118	118	52575
-105.328	0.0	118	118	52664
-106.258	0.0	113	113	53129
-106.86	0.0	141	141	53430
-108.104	0.0	118	118	54052
-108.692	0.0	115	115	54346
-109.292	0.0	80	80	54646
-110.246	0.0	117	117	55123
-111.124	0.0	115	115	55562
-111.724	0.0	51	51	55862
-112.702	0.0	118	118	56351
-113.54	0.0	114	114	56770
-114.14	0.0	176	176	57070
-114.886	0.0	117	117	57443
-115.974	0.0	113	113	57987
-116.574	0.0	124	124	58287
-117.154	0.0	117	117	58577
-118.406	0.0	115	115	59203
-118.906	0.0	11	11	59453
-120.518	0.0	118	118	60259
-120.738	0.0	115	115	60369
-121.238	0.0	199	199	60619
-122.41	0.0	118	118	61205
-123.072	0.0	113	113	61536
-123.572	0.0	178	178	61786
-124.384	0.0	118	118	62192
-125.404	0.0	115	115	62702
-125.904	0.0	70	70	62952
-127.0	0.0	118	118	63500
-127.72	0.0	115	115	63860
-128.22	0.0	3	3	64110
-128.938	0.0	118	118	64469
-130.052	0.0	114	114	65026
-130.652	0.0	174	174	65326
-131.344	0.0	117	117	65672
-132.486	0.0	115	115	66243
-133.084	0.0	33	33	66542
-134.178	0.0	118	118	67089
-134.36	0.0	118	118	67180
-134.918	0.0	114	114	67459
-135.518	0.0	191	191	67759
-136.416	0.0	118	118	68208
-137.35	0.0	115	115	68675
-137.95	0.0	82	82	68975
-138.788	0.0	118	118	69394
-139.784	0.0	114	114	69892
-140.382	0.0	185	185	70191
-141.182	0.0	117	117	70591
-142.214	0.0	114	114	71107
-142.714	0.0	160	160	71357
-143.376	0.0	117	117	71688
-144.532	0.0	115	115	72266
-145.132	0.0	42	42	72566
-145.946	0.0	118	118	72973
-146.964	0.0	114	114	73482
-147.564	0.0	192	192	73782
-148.33	0.0	118	118	74165
-149.398	0.0	114	114	74699
-149.998	0.0	188	188	74999
-151.138	0.0	117	117	75569
-151.83	0.0	115	115	75915
-152.33	0.0	64	64	76165
-153.242	0.0	118	118	76621
-153.436	0.0	118	118	76718
-154.162	0.0	114	114	77081
-154.662	0.0	150	150	77331
-155.342	0.0	117	117	77671
-156.494	0.0	115	115	78247
-157.094	0.0	30	30	78547
-158.32	0.0	117	117	79160
-158.912	0.0	115	115	79456
-159.41	0.0	55	55	79705
-160.51	0.0	118	118	80255
-161.244	0.0	113	113	80622
-161.842	0.0	127	127	80921
-162.572	0.0	118	118	81286
-163.676	0.0	115	115	81838
-164.174	0.0	9	9	82087
-165.046	0.0	118	118	82523
-165.054	0.0	118	118	82527
-166.008	0.0	115	115	83004
-166.608	0.0	39	39	83304
-167.712	0.0	118	118	83856
-168.44	0.0	115	115	84220
-169.04	0.0	94	94	84520
-169.822	0.0	117	117	84911
-170.874	0.0	115	115	85437
-171.374	0.0	21	21	85687
-172.228	0.0	118	118	86114
-173.208	0.0	114	114	86604
-173.708	0.0	153	153	86854
-174.924	0.0	117	117	87462
-175.524	0.0	113	113	87762
-176.004	0.0	110	110	88002
-177.064	0.0	117	117	88532
-177.854	0.0	115	115	88927
-178.456	0.0	31	31	89228
-179.456	0.0	117	117	89728
-180.288	0.0	114	114	90144
-180.788	0.0	152	152	90394
-181.734	0.0	117	117	90867
-182.62	0.0	115	115	91310
-183.22	0.0	93	93	91610
-183.992	0.0	118	118	91996
-185.054	0.0	113	113	92527
-185.554	0.0	46	46	92777
-186.28	0.0	117	117	93140
-187.386	0.0	115	115	93693
-187.886	0.0	69	69	93943
-188.742	0.0	118	118	94371
-189.702	0.0	113	113	94851
-190.302	0.0	122	122	95151
-190.852	0.0	117	117	95426
-192.134	0.0	115	115	96067
-192.634	0.0	62	62	96317
-193.376	0.0	118	118	96688
-194.468	0.0	115	115	97234
-195.068	0.0	27	27	97534
-195.896	0.0	117	117	97948
-196.9	0.0	113	113	98450
-197.5	0.0	125	125	98750
-198.168	0.0	117	117	99084
-199.334	0.0	115	115	99667
-199.834	0.0	54	54	99917
-200.656	0.0	118	118	100328
-201.666	0.0	115	115	100833
-202.166	0.0	52	52	101083
-202.996	0.0	117	117	101498
-203.998	0.0	114	114	101999
-204.596	0.0	173	173	102298
-205.194	0.0	117	117	102597
-206.414	0.0	113	113	103207
-206.914	0.0	105	105	103457
-207.574	0.0	117	117	103787
-208.746	0.0	115	115	104373
-209.246	0.0	17	17	104623
-210.328	0.0	117	117	105164
-211.078	0.0	115	115	105539
-211.58	0.0	22	22	105790
-212.18	0.0	118	118	106090
-213.412	0.0	115	115	106706
-214.01	0.0	98	98	107005
-214.678	0.0	118	118	107339
-215.844	0.0	113	113	107922
-216.344	0.0	2	2	108172
-217.276	0.0	117	117	108638
-218.178	0.0	115	115	109089
-218.678	0.0	63	63	109339
-219.472	0.0	118	118	109736
-220.494	0.0	113	113	110247
-221.094	0.0	129	129	110547
-221.99	0.0	118	118	110995
-222.924	0.0	113	113	111462
-223.424	0.0	189	189	111712
-224.626	0.0	117	117	112313
-225.258	0.0	115	115	112629
-225.758	0.0	14	14	112879
-226.58	0.0	118	118	113290
-227.592	0.0	114	114	113796
-228.092	0.0	146	146	114046
-228.746	0.0	117	117	114373
-229.924	0.0	114	114	114962
-230.424	0.0	169	169	115212
-231.61	0.0	117	117	115805
-232.256	0.0	115	115	116128
-232.856	0.0	50	50	116428
-234.202	0.0	117	117	117101
-234.672	0.0	115	115	117336
-235.172	0.0	198	198	117586
-236.146	0.0	118	118	118073
-237.006	0.0	113	113	118503
-237.506	0.0	167	167	118753
-238.766	0.0	118	118	119383
-239.338	0.0	114	114	119669
-239.838	0.0	168	168	119919
-240.714	0.0	118	118	120357
-241.67	0.0	113	113	120835
-242.17	0.0	13	13	121085
-243.21	0.0	117	117	121605
-244.002	0.0	115	115	122001
-244.602	0.0	28	28	122301
-246.25	0.0	117	117	123125
-246.436	0.0	115	115	123218
-247.036	0.0	89	89	123518
-247.792	0.0	117	117	123896
-248.868	0.0	115	115	124434
-249.368	0.0	19	19	124684
-250.242	0.0	118	118	125121
-251.184	0.0	113	113	125592
-251.786	0.0	132	132	125893
-252.444	0.0	117	117	126222
-253.616	0.0	114	114	126808
-254.218	0.0	196	196	127109
-255.16	0.0	117	117	127580
-256.048	0.0	115	115	128024
-256.548	0.0	73	73	128274
-257.196	0.0	118	118	128598
-258.382	0.0	115	115	129191
-258.882	0.0	61	61	129441
-259.766	0.0	118	118	129883
-260.716	0.0	113	113	130358
-261.314	0.0	142	142	130657
-261.858	0.0	117	117	130929
-263.148	0.0	115	115	131574
-263.748	0.0	99	99	131874
-264.694	0.0	118	118	132347
-265.564	0.0	115	115	132782
-266.164	0.0	84	84	133082
-266.828	0.0	118	118	133414
-267.996	0.0	113	113	133998
-268.498	0.0	145	145	134249
-269.054	0.0	117	117	134527
-270.33	0.0	115	115	135165
-270.83	0.0	4	4	135415
-271.944	0.0	117	117	135972
-272.662	0.0	114	114	136331
-273.26	0.0	175	175	136630
-273.8	0.0	117	117	136900
-275.094	0.0	114	114	137547
-275.594	0.0	162	162	137797
-276.084	0.0	117	117	138042
-277.426	0.0	115	115	138713
-278.026	0.0	104	104	139013
-279.292	0.0	117	117	139646
-279.86	0.0	115	115	139930
-280.46	0.0	41	41	140230
-281.252	0.0	118	118	140626
-282.276	0.0	113	113	141138
-282.876	0.0	135	135	141438
-283.282	0.0	117	117	141641
-284.708	0.0	115	115	142354
-285.208	0.0	18	18	142604
-285.924	0.0	118	118	142962
-287.04	0.0	113	113	143520
-287.64	0.0	139	139	143820
-287.902	0.0	117	117	143951
-289.474	0.0	114	114	144737
-289.974	0.0	164	164	144987
-290.778	0.0	118	118	145389
-291.806	0.0	115	115	145903
-292.406	0.0	43	43	146203
-293.59	0.0	118	118	146795
-294.24	0.0	114	114	147120
-294.838	0.0	171	171	147419
-295.388	0.0	117	117	147694
-296.656	0.0	114	114	148328
-297.254	0.0	172	172	148627
-297.84	0.0	117	117	148920
-299.086	0.0	115	115	149543
-299.586	0.0	74	74	149793
-300.988	0.0	117	117	150494
-301.42	0.0	115	115	150710
-301.92	0.0	20	20	150960
-302.918	0.0	117	117	151459
-303.752	0.0	113	113	151876
-304.354	0.0	138	138	152177
-305.058	0.0	118	118	152529
-305.244	0.0	118	118	152622
-306.186	0.0	113	113	153093
-306.686	0.0	1	1	153343
-307.824	0.0	117	117	153912
-308.518	0.0	115	115	154259
-309.118	0.0	83	83	154559
-310.404	0.0	118	118	155202
-310.952	0.0	115	115	155476
-311.55	0.0	103	103	155775
-312.506	0.0	117	117	156253
-313.368	0.0	115	115	156684
-313.966	0.0	49	49	156983
-314.586	0.0	118	118	157293
-315.8	0.0	113	113	157900
-316.3	0.0	109	109	158150
-317.156	0.0	118	118	158578
-318.132	0.0	113	113	159066
-318.632	0.0	90	90	159316
-319.256	0.0	117	117	159628
-320.464	0.0	115	115	160232
-320.964	0.0	25	25	160482
-321.874	0.0	118	118	160937
-321.882	0.0	118	118	160941
-322.796	0.0	113	113	161398
-323.396	0.0	126	126	161698
-324.358	0.0	118	118	162179
-325.23	0.0	114	114	162615
-325.73	0.0	170	170	162865
-326.562	0.0	118	118	163281
-327.546	0.0	114	114	163773
-328.146	0.0	194	194	164073
-328.748	0.0	118	118	164374
-329.98	0.0	115	115	164990
-330.578	0.0	95	95	165289
-331.95	0.0	118	118	165975
-332.412	0.0	113	113	166206
-332.912	0.0	68	68	166456
-334.266	0.0	117	117	167133
-334.744	0.0	113	113	167372
-335.244	0.0	108	108	167622
-336.136	0.0	117	117	168068
-337.078	0.0	115	115	168539
-337.578	0.0	15	15	168789
-338.548	0.0	117	117	169274
-339.41	0.0	115	115	169705
-339.91	0.0	75	75	169955
-340.876	0.0	117	117	170438
-341.742	0.0	115	115	170871
-342.31	0.0	87	87	171155
-343.234	0.0	117	117	171617
-344.158	0.0	113	113	172079
-344.658	0.0	101	101	172329
-345.814	0.0	117	117	172907
-346.492	0.0	113	113	173246
-346.992	0.0	24	24	173496
-348.048	0.0	117	117	174024
-348.824	0.0	114	114	174412
-349.424	0.0	181	181	174712
-350.406	0.0	117	117	175203
-351.256	0.0	115	115	175628
-351.856	0.0	32	32	175928
-352.68	0.0	117	117	176340
-353.69	0.0	113	113	176845
-354.29	0.0	140	140	177145
-355.07	0.0	117	117	177535
-356.122	0.0	115	115	178061
-356.722	0.0	91	91	178361
-357.978	0.0	118	118	178989
-358.538	0.0	115	115	179269
-359.038	0.0	5	5	179519
-360.444	0.0	117	117	180222
-360.87	0.0	115	115	180435
-361.47	0.0	97	97	180735
-362.36	0.0	118	118	181180
-363.302	0.0	115	115	181651
-363.802	0.0	72	72	181901
-364.748	0.0	117	117	182374
-365.636	0.0	115	115	182818
-366.234	0.0	29	29	183117
-366.784	0.0	118	118	183392
-368.068	0.0	115	115	184034
-368.568	0.0	23	23	184284
-369.338	0.0	118	118	184669
-370.402	0.0	114	114	185201
-371.0	0.0	184	184	185500
-371.608	0.0	117	117	185804
-372.818	0.0	114	114	186409
-373.416	0.0	177	177	186708
-374.772	0.0	118	118	187386
-375.25	0.0	115	115	187625
-375.85	0.0	86	86	187925
-376.6	0.0	118	118	188300
-377.682	0.0	114	114	188841
-378.282	0.0	186	186	189141
-378.84	0.0	117	117	189420
-380.114	0.0	113	113	190057
-380.714	0.0	119	119	190357
-381.35	0.0	117	117	190675
-382.546	0.0	114	114	191273
-383.046	0.0	163	163	191523
-383.8	0.0	117	117	191900
-384.88	0.0	115	115	192440
-385.38	0.0	67	67	192690
-386.706	0.0	117	117	193353
-387.212	0.0	115	115	193606
-387.712	0.0	58	58	193856
-388.502	0.0	118	118	194251
-389.53	0.0	114	114	194765
-390.128	0.0	179	179	195064
-391.048	0.0	117	117	195524
-391.962	0.0	115	115	195981
-392.462	0.0	10	10	196231
-393.186	0.0	118	118	196593
-394.294	0.0	115	115	197147
-394.894	0.0	44	44	197447
-395.618	0.0	118	118	197809
-396.726	0.0	114	114	198363
-397.226	0.0	159	159	198613
-397.848	0.0	117	117	198924
-399.058	0.0	113	113	199529
-399.66	0.0	133	133	199830
-400.24	0.0	117	117	200120
-401.492	0.0	115	115	200746
-401.992	0.0	197	197	200996
-403.09	0.0	117	117	201545
-403.808	0.0	114	114	201904
-404.408	0.0	180	180	202204
-405.472	0.0	117	117	202736
-406.242	0.0	113	113	203121
-406.84	0.0	143	143	203420
-407.862	0.0	118	118	203931
-408.674	0.0	114	114	204337
-409.174	0.0	144	144	204587
-410.018	0.0	117	117	205009
-411.006	0.0	115	115	205503
-411.606	0.0	45	45	205803
-412.614	0.0	117	117	206307
-413.438	0.0	113	113	206719
-413.938	0.0	106	106	206969
-414.798	0.0	118	118	207399
-415.77	0.0	115	115	207885
-416.272	0.0	53	53	208136
-417.808	0.0	117	117	208904
-418.104	0.0	114	114	209052
-418.704	0.0	195	195	209352
-419.73	0.0	118	118	209865
-420.52	0.0	115	115	210260
-421.12	0.0	96	96	210560
-421.802	0.0	117	117	210901
-422.954	0.0	115	115	211477
-423.552	0.0	100	100	211776
-424.73	0.0	117	117	212365
-425.386	0.0	114	114	212693
-425.886	0.0	151	151	212943
-427.15	0.0	117	117	213575
-427.718	0.0	113	113	213859
-428.318	0.0	121	121	214159
-429.0	0.0	117	117	214500
-430.15	0.0	113	113	215075
-430.75	0.0	137	137	215375
-431.848	0.0	117	117	215924
-432.584	0.0	114	114	216292
-433.084	0.0	165	165	216542
-433.966	0.0	118	118	216983
-434.9	0.0	114	114	217450
-435.498	0.0	187	187	217749
-436.346	0.0	117	117	218173
-437.332	0.0	115	115	218666
-437.93	0.0	92	92	218965
-438.63	0.0	117	117	219315
-439.764	0.0	115	115	219882
-440.264	0.0	76	76	220132
-441.61	0.0	117	117	220805
-442.096	0.0	115	115	221048
-442.596	0.0	65	65	221298
-443.502	0.0	118	118	221751
-444.43	0.0	114	114	222215
-444.93	0.0	147	147	222465
-445.63	0.0	117	117	222815
-446.762	0.0	113	113	223381
-447.262	0.0	35	35	223631
-448.25	0.0	117	117	224125
-449.096	0.0	115	115	224548
-449.694	0.0	34	34	224847
-450.592	0.0	117	117	225296
-451.512	0.0	113	113	225756
-452.112	0.0	136	136	226056
-452.876	0.0	117	117	226438
-453.944	0.0	115	115	226972
-454.542	0.0	88	88	227271
-455.242	0.0	118	118	227621
-456.376	0.0	114	114	228188
-456.876	0.0	148	148	228438
-457.438	0.0	117	117	228719
-458.708	0.0	114	114	229354
-459.308	0.0	182	182	229654
-460.124	0.0	118	118	230062
-461.142	0.0	112	112	230571
+onset	duration	trial_type	value	sample	cue	target	single_double	csi	dimming
+1.0	0.0	response	254	500	n/a	n/a	n/a	n/a	n/a
+1.004	0.0	241	241	502	n/a	n/a	n/a	n/a	n/a
+4.172	0.0	cue	245	2086	central	n/a	n/a	n/a	n/a
+4.67	0.0	stimulus	105	2335	central	left	single	short	vertical
+5.92	0.0	response	255	2960	n/a	n/a	n/a	n/a	n/a
+6.486	0.0	cue	243	3243	left	n/a	n/a	n/a	n/a
+7.086	0.0	stimulus	34	3543	left	left	single	long	horizontal
+7.988	0.0	response	255	3994	n/a	n/a	n/a	n/a	n/a
+8.918	0.0	cue	243	4459	left	n/a	n/a	n/a	n/a
+9.42	0.0	stimulus	6	4710	left	left	single	short	horizontal
+10.188	0.0	response	254	5094	n/a	n/a	n/a	n/a	n/a
+11.252	0.0	cue	245	5626	central	n/a	n/a	n/a	n/a
+11.852	0.0	stimulus	130	5926	central	left	single	long	horizontal
+12.53	0.0	response	255	6265	n/a	n/a	n/a	n/a	n/a
+13.686	0.0	cue	244	6843	right	n/a	n/a	n/a	n/a
+14.186	0.0	stimulus	59	7093	right	right	single	short	vertical
+14.836	0.0	response	255	7418	n/a	n/a	n/a	n/a	n/a
+15.044	0.0	response	255	7522	n/a	n/a	n/a	n/a	n/a
+16.018	0.0	cue	245	8009	central	n/a	n/a	n/a	n/a
+16.618	0.0	stimulus	141	8309	central	left	double	long	vertical
+17.644	0.0	response	255	8822	n/a	n/a	n/a	n/a	n/a
+18.452	0.0	cue	243	9226	left	n/a	n/a	n/a	n/a
+18.95	0.0	stimulus	15	9475	left	left	double	short	vertical
+19.786	0.0	response	254	9893	n/a	n/a	n/a	n/a	n/a
+20.766	0.0	cue	245	10383	central	n/a	n/a	n/a	n/a
+21.368	0.0	stimulus	169	10684	central	right	single	long	vertical
+22.464	0.0	response	254	11232	n/a	n/a	n/a	n/a	n/a
+23.2	0.0	cue	244	11600	right	n/a	n/a	n/a	n/a
+23.7	0.0	stimulus	64	11850	right	right	double	short	horizontal
+24.54	0.0	response	254	12270	n/a	n/a	n/a	n/a	n/a
+25.532	0.0	cue	245	12766	central	n/a	n/a	n/a	n/a
+26.132	0.0	stimulus	171	13066	central	right	single	long	vertical
+26.942	0.0	response	255	13471	n/a	n/a	n/a	n/a	n/a
+27.964	0.0	cue	245	13982	central	n/a	n/a	n/a	n/a
+28.564	0.0	stimulus	131	14282	central	left	single	long	vertical
+29.438	0.0	response	254	14719	n/a	n/a	n/a	n/a	n/a
+30.398	0.0	cue	245	15199	central	n/a	n/a	n/a	n/a
+30.996	0.0	stimulus	140	15498	central	left	double	long	horizontal
+31.764	0.0	response	255	15882	n/a	n/a	n/a	n/a	n/a
+32.83	0.0	cue	243	16415	left	n/a	n/a	n/a	n/a
+33.43	0.0	stimulus	36	16715	left	left	single	long	horizontal
+34.188	0.0	response	255	17094	n/a	n/a	n/a	n/a	n/a
+35.262	0.0	cue	245	17631	central	n/a	n/a	n/a	n/a
+35.762	0.0	stimulus	151	17881	central	right	single	short	vertical
+37.118	0.0	response	254	18559	n/a	n/a	n/a	n/a	n/a
+37.58	0.0	cue	244	18790	right	n/a	n/a	n/a	n/a
+38.078	0.0	stimulus	53	19039	right	right	single	short	vertical
+38.868	0.0	response	254	19434	n/a	n/a	n/a	n/a	n/a
+39.91	0.0	cue	245	19955	central	n/a	n/a	n/a	n/a
+40.41	0.0	stimulus	162	20205	central	right	double	short	horizontal
+41.506	0.0	response	255	20753	n/a	n/a	n/a	n/a	n/a
+42.244	0.0	cue	245	21122	central	n/a	n/a	n/a	n/a
+42.744	0.0	stimulus	168	21372	central	right	double	short	horizontal
+43.686	0.0	response	255	21843	n/a	n/a	n/a	n/a	n/a
+44.578	0.0	cue	245	22289	central	n/a	n/a	n/a	n/a
+45.076	0.0	stimulus	103	22538	central	left	single	short	vertical
+45.79	0.0	response	254	22895	n/a	n/a	n/a	n/a	n/a
+46.91	0.0	cue	245	23455	central	n/a	n/a	n/a	n/a
+47.41	0.0	stimulus	149	23705	central	right	single	short	vertical
+48.754	0.0	response	254	24377	n/a	n/a	n/a	n/a	n/a
+49.242	0.0	cue	243	24621	left	n/a	n/a	n/a	n/a
+49.742	0.0	stimulus	17	24871	left	left	double	short	vertical
+50.46	0.0	response	254	25230	n/a	n/a	n/a	n/a	n/a
+51.556	0.0	cue	244	25778	right	n/a	n/a	n/a	n/a
+52.056	0.0	stimulus	60	26028	right	right	single	short	horizontal
+52.728	0.0	response	255	26364	n/a	n/a	n/a	n/a	n/a
+53.89	0.0	cue	244	26945	right	n/a	n/a	n/a	n/a
+54.39	0.0	stimulus	58	27195	right	right	single	short	horizontal
+55.294	0.0	response	255	27647	n/a	n/a	n/a	n/a	n/a
+56.224	0.0	cue	245	28112	central	n/a	n/a	n/a	n/a
+56.822	0.0	stimulus	121	28411	central	left	single	long	vertical
+57.48	0.0	response	254	28740	n/a	n/a	n/a	n/a	n/a
+58.656	0.0	cue	243	29328	left	n/a	n/a	n/a	n/a
+59.256	0.0	stimulus	37	29628	left	left	double	long	vertical
+59.884	0.0	response	254	29942	n/a	n/a	n/a	n/a	n/a
+61.088	0.0	cue	245	30544	central	n/a	n/a	n/a	n/a
+61.688	0.0	stimulus	132	30844	central	left	single	long	horizontal
+62.518	0.0	response	255	31259	n/a	n/a	n/a	n/a	n/a
+63.522	0.0	cue	245	31761	central	n/a	n/a	n/a	n/a
+64.022	0.0	stimulus	152	32011	central	right	single	short	horizontal
+64.988	0.0	response	254	32494	n/a	n/a	n/a	n/a	n/a
+65.854	0.0	cue	243	32927	left	n/a	n/a	n/a	n/a
+66.454	0.0	stimulus	27	33227	left	left	single	long	vertical
+67.03	0.0	response	254	33515	n/a	n/a	n/a	n/a	n/a
+68.27	0.0	cue	244	34135	right	n/a	n/a	n/a	n/a
+68.77	0.0	stimulus	69	34385	right	right	double	short	vertical
+69.666	0.0	response	255	34833	n/a	n/a	n/a	n/a	n/a
+70.602	0.0	cue	245	35301	central	n/a	n/a	n/a	n/a
+71.102	0.0	stimulus	158	35551	central	right	double	short	horizontal
+72.168	0.0	response	255	36084	n/a	n/a	n/a	n/a	n/a
+72.936	0.0	cue	243	36468	left	n/a	n/a	n/a	n/a
+73.436	0.0	stimulus	3	36718	left	left	single	short	vertical
+74.038	0.0	response	254	37019	n/a	n/a	n/a	n/a	n/a
+75.268	0.0	cue	244	37634	right	n/a	n/a	n/a	n/a
+75.868	0.0	stimulus	93	37934	right	right	double	long	vertical
+76.568	0.0	response	255	38284	n/a	n/a	n/a	n/a	n/a
+77.702	0.0	cue	245	38851	central	n/a	n/a	n/a	n/a
+78.2	0.0	stimulus	112	39100	central	left	double	short	horizontal
+79.432	0.0	response	255	39716	n/a	n/a	n/a	n/a	n/a
+80.034	0.0	cue	243	40017	left	n/a	n/a	n/a	n/a
+80.534	0.0	stimulus	4	40267	left	left	single	short	horizontal
+81.152	0.0	response	254	40576	n/a	n/a	n/a	n/a	n/a
+82.35	0.0	cue	243	41175	left	n/a	n/a	n/a	n/a
+82.85	0.0	stimulus	21	41425	left	left	double	short	vertical
+83.676	0.0	response	255	41838	n/a	n/a	n/a	n/a	n/a
+84.68	0.0	cue	245	42340	central	n/a	n/a	n/a	n/a
+85.182	0.0	stimulus	104	42591	central	left	single	short	horizontal
+86.288	0.0	response	255	43144	n/a	n/a	n/a	n/a	n/a
+87.014	0.0	cue	244	43507	right	n/a	n/a	n/a	n/a
+87.514	0.0	stimulus	61	43757	right	right	double	short	vertical
+88.118	0.0	response	254	44059	n/a	n/a	n/a	n/a	n/a
+89.348	0.0	cue	245	44674	central	n/a	n/a	n/a	n/a
+89.948	0.0	stimulus	175	44974	central	right	single	long	vertical
+91.326	0.0	response	255	45663	n/a	n/a	n/a	n/a	n/a
+91.78	0.0	cue	245	45890	central	n/a	n/a	n/a	n/a
+92.38	0.0	stimulus	134	46190	central	left	double	long	horizontal
+93.354	0.0	response	255	46677	n/a	n/a	n/a	n/a	n/a
+93.362	0.0	response	255	46681	n/a	n/a	n/a	n/a	n/a
+94.212	0.0	cue	245	47106	central	n/a	n/a	n/a	n/a
+94.712	0.0	stimulus	109	47356	central	left	double	short	vertical
+95.772	0.0	response	254	47886	n/a	n/a	n/a	n/a	n/a
+96.528	0.0	cue	244	48264	right	n/a	n/a	n/a	n/a
+97.128	0.0	stimulus	90	48564	right	right	double	long	horizontal
+98.042	0.0	response	254	49021	n/a	n/a	n/a	n/a	n/a
+98.96	0.0	cue	244	49480	right	n/a	n/a	n/a	n/a
+99.56	0.0	stimulus	84	49780	right	right	single	long	horizontal
+100.86	0.0	response	254	50430	n/a	n/a	n/a	n/a	n/a
+101.394	0.0	cue	243	50697	left	n/a	n/a	n/a	n/a
+101.994	0.0	stimulus	25	50997	left	left	single	long	vertical
+102.672	0.0	response	254	51336	n/a	n/a	n/a	n/a	n/a
+103.826	0.0	cue	245	51913	central	n/a	n/a	n/a	n/a
+104.426	0.0	stimulus	190	52213	central	right	double	long	horizontal
+105.15	0.0	response	255	52575	n/a	n/a	n/a	n/a	n/a
+105.328	0.0	response	255	52664	n/a	n/a	n/a	n/a	n/a
+106.258	0.0	cue	243	53129	left	n/a	n/a	n/a	n/a
+106.86	0.0	stimulus	46	53430	left	left	double	long	horizontal
+108.104	0.0	response	255	54052	n/a	n/a	n/a	n/a	n/a
+108.692	0.0	cue	245	54346	central	n/a	n/a	n/a	n/a
+109.292	0.0	stimulus	170	54646	central	right	single	long	horizontal
+110.246	0.0	response	254	55123	n/a	n/a	n/a	n/a	n/a
+111.124	0.0	cue	245	55562	central	n/a	n/a	n/a	n/a
+111.724	0.0	stimulus	144	55862	central	left	double	long	horizontal
+112.702	0.0	response	255	56351	n/a	n/a	n/a	n/a	n/a
+113.54	0.0	cue	244	56770	right	n/a	n/a	n/a	n/a
+114.14	0.0	stimulus	78	57070	right	right	single	long	horizontal
+114.886	0.0	response	254	57443	n/a	n/a	n/a	n/a	n/a
+115.974	0.0	cue	243	57987	left	n/a	n/a	n/a	n/a
+116.574	0.0	stimulus	30	58287	left	left	single	long	horizontal
+117.154	0.0	response	254	58577	n/a	n/a	n/a	n/a	n/a
+118.406	0.0	cue	245	59203	central	n/a	n/a	n/a	n/a
+118.906	0.0	stimulus	108	59453	central	left	single	short	horizontal
+120.518	0.0	response	255	60259	n/a	n/a	n/a	n/a	n/a
+120.738	0.0	cue	245	60369	central	n/a	n/a	n/a	n/a
+121.238	0.0	stimulus	99	60619	central	left	single	short	vertical
+122.41	0.0	response	255	61205	n/a	n/a	n/a	n/a	n/a
+123.072	0.0	cue	243	61536	left	n/a	n/a	n/a	n/a
+123.572	0.0	stimulus	8	61786	left	left	single	short	horizontal
+124.384	0.0	response	255	62192	n/a	n/a	n/a	n/a	n/a
+125.404	0.0	cue	245	62702	central	n/a	n/a	n/a	n/a
+125.904	0.0	stimulus	161	62952	central	right	double	short	vertical
+127.0	0.0	response	255	63500	n/a	n/a	n/a	n/a	n/a
+127.72	0.0	cue	245	63860	central	n/a	n/a	n/a	n/a
+128.22	0.0	stimulus	100	64110	central	left	single	short	horizontal
+128.938	0.0	response	255	64469	n/a	n/a	n/a	n/a	n/a
+130.052	0.0	cue	244	65026	right	n/a	n/a	n/a	n/a
+130.652	0.0	stimulus	76	65326	right	right	single	long	horizontal
+131.344	0.0	response	254	65672	n/a	n/a	n/a	n/a	n/a
+132.486	0.0	cue	245	66243	central	n/a	n/a	n/a	n/a
+133.084	0.0	stimulus	128	66542	central	left	single	long	horizontal
+134.178	0.0	response	255	67089	n/a	n/a	n/a	n/a	n/a
+134.36	0.0	response	255	67180	n/a	n/a	n/a	n/a	n/a
+134.918	0.0	cue	244	67459	right	n/a	n/a	n/a	n/a
+135.518	0.0	stimulus	91	67759	right	right	double	long	vertical
+136.416	0.0	response	255	68208	n/a	n/a	n/a	n/a	n/a
+137.35	0.0	cue	245	68675	central	n/a	n/a	n/a	n/a
+137.95	0.0	stimulus	172	68975	central	right	single	long	horizontal
+138.788	0.0	response	255	69394	n/a	n/a	n/a	n/a	n/a
+139.784	0.0	cue	244	69892	right	n/a	n/a	n/a	n/a
+140.382	0.0	stimulus	86	70191	right	right	double	long	horizontal
+141.182	0.0	response	254	70591	n/a	n/a	n/a	n/a	n/a
+142.214	0.0	cue	244	71107	right	n/a	n/a	n/a	n/a
+142.714	0.0	stimulus	63	71357	right	right	double	short	vertical
+143.376	0.0	response	254	71688	n/a	n/a	n/a	n/a	n/a
+144.532	0.0	cue	245	72266	central	n/a	n/a	n/a	n/a
+145.132	0.0	stimulus	136	72566	central	left	double	long	horizontal
+145.946	0.0	response	255	72973	n/a	n/a	n/a	n/a	n/a
+146.964	0.0	cue	244	73482	right	n/a	n/a	n/a	n/a
+147.564	0.0	stimulus	92	73782	right	right	double	long	horizontal
+148.33	0.0	response	255	74165	n/a	n/a	n/a	n/a	n/a
+149.398	0.0	cue	244	74699	right	n/a	n/a	n/a	n/a
+149.998	0.0	stimulus	89	74999	right	right	double	long	vertical
+151.138	0.0	response	254	75569	n/a	n/a	n/a	n/a	n/a
+151.83	0.0	cue	245	75915	central	n/a	n/a	n/a	n/a
+152.33	0.0	stimulus	156	76165	central	right	single	short	horizontal
+153.242	0.0	response	255	76621	n/a	n/a	n/a	n/a	n/a
+153.436	0.0	response	255	76718	n/a	n/a	n/a	n/a	n/a
+154.162	0.0	cue	244	77081	right	n/a	n/a	n/a	n/a
+154.662	0.0	stimulus	54	77331	right	right	single	short	horizontal
+155.342	0.0	response	254	77671	n/a	n/a	n/a	n/a	n/a
+156.494	0.0	cue	245	78247	central	n/a	n/a	n/a	n/a
+157.094	0.0	stimulus	125	78547	central	left	single	long	vertical
+158.32	0.0	response	254	79160	n/a	n/a	n/a	n/a	n/a
+158.912	0.0	cue	245	79456	central	n/a	n/a	n/a	n/a
+159.41	0.0	stimulus	148	79705	central	right	single	short	horizontal
+160.51	0.0	response	255	80255	n/a	n/a	n/a	n/a	n/a
+161.244	0.0	cue	243	80622	left	n/a	n/a	n/a	n/a
+161.842	0.0	stimulus	33	80921	left	left	single	long	vertical
+162.572	0.0	response	255	81286	n/a	n/a	n/a	n/a	n/a
+163.676	0.0	cue	245	81838	central	n/a	n/a	n/a	n/a
+164.174	0.0	stimulus	106	82087	central	left	single	short	horizontal
+165.046	0.0	response	255	82523	n/a	n/a	n/a	n/a	n/a
+165.054	0.0	response	255	82527	n/a	n/a	n/a	n/a	n/a
+166.008	0.0	cue	245	83004	central	n/a	n/a	n/a	n/a
+166.608	0.0	stimulus	133	83304	central	left	double	long	vertical
+167.712	0.0	response	255	83856	n/a	n/a	n/a	n/a	n/a
+168.44	0.0	cue	245	84220	central	n/a	n/a	n/a	n/a
+169.04	0.0	stimulus	183	84520	central	right	double	long	vertical
+169.822	0.0	response	254	84911	n/a	n/a	n/a	n/a	n/a
+170.874	0.0	cue	245	85437	central	n/a	n/a	n/a	n/a
+171.374	0.0	stimulus	117	85687	central	left	double	short	vertical
+172.228	0.0	response	255	86114	n/a	n/a	n/a	n/a	n/a
+173.208	0.0	cue	244	86604	right	n/a	n/a	n/a	n/a
+173.708	0.0	stimulus	57	86854	right	right	single	short	vertical
+174.924	0.0	response	254	87462	n/a	n/a	n/a	n/a	n/a
+175.524	0.0	cue	243	87762	left	n/a	n/a	n/a	n/a
+176.004	0.0	stimulus	24	88002	left	left	double	short	horizontal
+177.064	0.0	response	254	88532	n/a	n/a	n/a	n/a	n/a
+177.854	0.0	cue	245	88927	central	n/a	n/a	n/a	n/a
+178.456	0.0	stimulus	126	89228	central	left	single	long	horizontal
+179.456	0.0	response	254	89728	n/a	n/a	n/a	n/a	n/a
+180.288	0.0	cue	244	90144	right	n/a	n/a	n/a	n/a
+180.788	0.0	stimulus	56	90394	right	right	single	short	horizontal
+181.734	0.0	response	254	90867	n/a	n/a	n/a	n/a	n/a
+182.62	0.0	cue	245	91310	central	n/a	n/a	n/a	n/a
+183.22	0.0	stimulus	182	91610	central	right	double	long	horizontal
+183.992	0.0	response	255	91996	n/a	n/a	n/a	n/a	n/a
+185.054	0.0	cue	243	92527	left	n/a	n/a	n/a	n/a
+185.554	0.0	stimulus	14	92777	left	left	double	short	horizontal
+186.28	0.0	response	254	93140	n/a	n/a	n/a	n/a	n/a
+187.386	0.0	cue	245	93693	central	n/a	n/a	n/a	n/a
+187.886	0.0	stimulus	160	93943	central	right	double	short	horizontal
+188.742	0.0	response	255	94371	n/a	n/a	n/a	n/a	n/a
+189.702	0.0	cue	243	94851	left	n/a	n/a	n/a	n/a
+190.302	0.0	stimulus	29	95151	left	left	single	long	vertical
+190.852	0.0	response	254	95426	n/a	n/a	n/a	n/a	n/a
+192.134	0.0	cue	245	96067	central	n/a	n/a	n/a	n/a
+192.634	0.0	stimulus	154	96317	central	right	single	short	horizontal
+193.376	0.0	response	255	96688	n/a	n/a	n/a	n/a	n/a
+194.468	0.0	cue	245	97234	central	n/a	n/a	n/a	n/a
+195.068	0.0	stimulus	122	97534	central	left	single	long	horizontal
+195.896	0.0	response	254	97948	n/a	n/a	n/a	n/a	n/a
+196.9	0.0	cue	243	98450	left	n/a	n/a	n/a	n/a
+197.5	0.0	stimulus	31	98750	left	left	single	long	vertical
+198.168	0.0	response	254	99084	n/a	n/a	n/a	n/a	n/a
+199.334	0.0	cue	245	99667	central	n/a	n/a	n/a	n/a
+199.834	0.0	stimulus	147	99917	central	right	single	short	vertical
+200.656	0.0	response	255	100328	n/a	n/a	n/a	n/a	n/a
+201.666	0.0	cue	245	100833	central	n/a	n/a	n/a	n/a
+202.166	0.0	stimulus	145	101083	central	right	single	short	vertical
+202.996	0.0	response	254	101498	n/a	n/a	n/a	n/a	n/a
+203.998	0.0	cue	244	101999	right	n/a	n/a	n/a	n/a
+204.596	0.0	stimulus	75	102298	right	right	single	long	vertical
+205.194	0.0	response	254	102597	n/a	n/a	n/a	n/a	n/a
+206.414	0.0	cue	243	103207	left	n/a	n/a	n/a	n/a
+206.914	0.0	stimulus	2	103457	left	left	single	short	horizontal
+207.574	0.0	response	254	103787	n/a	n/a	n/a	n/a	n/a
+208.746	0.0	cue	245	104373	central	n/a	n/a	n/a	n/a
+209.246	0.0	stimulus	113	104623	central	left	double	short	vertical
+210.328	0.0	response	254	105164	n/a	n/a	n/a	n/a	n/a
+211.078	0.0	cue	245	105539	central	n/a	n/a	n/a	n/a
+211.58	0.0	stimulus	118	105790	central	left	double	short	horizontal
+212.18	0.0	response	255	106090	n/a	n/a	n/a	n/a	n/a
+213.412	0.0	cue	245	106706	central	n/a	n/a	n/a	n/a
+214.01	0.0	stimulus	187	107005	central	right	double	long	vertical
+214.678	0.0	response	255	107339	n/a	n/a	n/a	n/a	n/a
+215.844	0.0	cue	243	107922	left	n/a	n/a	n/a	n/a
+216.344	0.0	stimulus	10	108172	left	left	single	short	horizontal
+217.276	0.0	response	254	108638	n/a	n/a	n/a	n/a	n/a
+218.178	0.0	cue	245	109089	central	n/a	n/a	n/a	n/a
+218.678	0.0	stimulus	155	109339	central	right	single	short	vertical
+219.472	0.0	response	255	109736	n/a	n/a	n/a	n/a	n/a
+220.494	0.0	cue	243	110247	left	n/a	n/a	n/a	n/a
+221.094	0.0	stimulus	35	110547	left	left	single	long	vertical
+221.99	0.0	response	255	110995	n/a	n/a	n/a	n/a	n/a
+222.924	0.0	cue	243	111462	left	n/a	n/a	n/a	n/a
+223.424	0.0	stimulus	9	111712	left	left	single	short	vertical
+224.626	0.0	response	254	112313	n/a	n/a	n/a	n/a	n/a
+225.258	0.0	cue	245	112629	central	n/a	n/a	n/a	n/a
+225.758	0.0	stimulus	110	112879	central	left	double	short	horizontal
+226.58	0.0	response	255	113290	n/a	n/a	n/a	n/a	n/a
+227.592	0.0	cue	244	113796	right	n/a	n/a	n/a	n/a
+228.092	0.0	stimulus	50	114046	right	right	single	short	horizontal
+228.746	0.0	response	254	114373	n/a	n/a	n/a	n/a	n/a
+229.924	0.0	cue	244	114962	right	n/a	n/a	n/a	n/a
+230.424	0.0	stimulus	71	115212	right	right	double	short	vertical
+231.61	0.0	response	254	115805	n/a	n/a	n/a	n/a	n/a
+232.256	0.0	cue	245	116128	central	n/a	n/a	n/a	n/a
+232.856	0.0	stimulus	143	116428	central	left	double	long	vertical
+234.202	0.0	response	254	117101	n/a	n/a	n/a	n/a	n/a
+234.672	0.0	cue	245	117336	central	n/a	n/a	n/a	n/a
+235.172	0.0	stimulus	98	117586	central	left	single	short	horizontal
+236.146	0.0	response	255	118073	n/a	n/a	n/a	n/a	n/a
+237.006	0.0	cue	243	118503	left	n/a	n/a	n/a	n/a
+237.506	0.0	stimulus	7	118753	left	left	single	short	vertical
+238.766	0.0	response	255	119383	n/a	n/a	n/a	n/a	n/a
+239.338	0.0	cue	244	119669	right	n/a	n/a	n/a	n/a
+239.838	0.0	stimulus	70	119919	right	right	double	short	horizontal
+240.714	0.0	response	255	120357	n/a	n/a	n/a	n/a	n/a
+241.67	0.0	cue	243	120835	left	n/a	n/a	n/a	n/a
+242.17	0.0	stimulus	11	121085	left	left	single	short	vertical
+243.21	0.0	response	254	121605	n/a	n/a	n/a	n/a	n/a
+244.002	0.0	cue	245	122001	central	n/a	n/a	n/a	n/a
+244.602	0.0	stimulus	123	122301	central	left	single	long	vertical
+246.25	0.0	response	254	123125	n/a	n/a	n/a	n/a	n/a
+246.436	0.0	cue	245	123218	central	n/a	n/a	n/a	n/a
+247.036	0.0	stimulus	179	123518	central	right	single	long	vertical
+247.792	0.0	response	254	123896	n/a	n/a	n/a	n/a	n/a
+248.868	0.0	cue	245	124434	central	n/a	n/a	n/a	n/a
+249.368	0.0	stimulus	115	124684	central	left	double	short	vertical
+250.242	0.0	response	255	125121	n/a	n/a	n/a	n/a	n/a
+251.184	0.0	cue	243	125592	left	n/a	n/a	n/a	n/a
+251.786	0.0	stimulus	38	125893	left	left	double	long	horizontal
+252.444	0.0	response	254	126222	n/a	n/a	n/a	n/a	n/a
+253.616	0.0	cue	244	126808	right	n/a	n/a	n/a	n/a
+254.218	0.0	stimulus	96	127109	right	right	double	long	horizontal
+255.16	0.0	response	254	127580	n/a	n/a	n/a	n/a	n/a
+256.048	0.0	cue	245	128024	central	n/a	n/a	n/a	n/a
+256.548	0.0	stimulus	164	128274	central	right	double	short	horizontal
+257.196	0.0	response	255	128598	n/a	n/a	n/a	n/a	n/a
+258.382	0.0	cue	245	129191	central	n/a	n/a	n/a	n/a
+258.882	0.0	stimulus	153	129441	central	right	single	short	vertical
+259.766	0.0	response	255	129883	n/a	n/a	n/a	n/a	n/a
+260.716	0.0	cue	243	130358	left	n/a	n/a	n/a	n/a
+261.314	0.0	stimulus	47	130657	left	left	double	long	vertical
+261.858	0.0	response	254	130929	n/a	n/a	n/a	n/a	n/a
+263.148	0.0	cue	245	131574	central	n/a	n/a	n/a	n/a
+263.748	0.0	stimulus	188	131874	central	right	double	long	horizontal
+264.694	0.0	response	255	132347	n/a	n/a	n/a	n/a	n/a
+265.564	0.0	cue	245	132782	central	n/a	n/a	n/a	n/a
+266.164	0.0	stimulus	174	133082	central	right	single	long	horizontal
+266.828	0.0	response	255	133414	n/a	n/a	n/a	n/a	n/a
+267.996	0.0	cue	243	133998	left	n/a	n/a	n/a	n/a
+268.498	0.0	stimulus	5	134249	left	left	single	short	vertical
+269.054	0.0	response	254	134527	n/a	n/a	n/a	n/a	n/a
+270.33	0.0	cue	245	135165	central	n/a	n/a	n/a	n/a
+270.83	0.0	stimulus	101	135415	central	left	single	short	vertical
+271.944	0.0	response	254	135972	n/a	n/a	n/a	n/a	n/a
+272.662	0.0	cue	244	136331	right	n/a	n/a	n/a	n/a
+273.26	0.0	stimulus	77	136630	right	right	single	long	vertical
+273.8	0.0	response	254	136900	n/a	n/a	n/a	n/a	n/a
+275.094	0.0	cue	244	137547	right	n/a	n/a	n/a	n/a
+275.594	0.0	stimulus	65	137797	right	right	double	short	vertical
+276.084	0.0	response	254	138042	n/a	n/a	n/a	n/a	n/a
+277.426	0.0	cue	245	138713	central	n/a	n/a	n/a	n/a
+278.026	0.0	stimulus	192	139013	central	right	double	long	horizontal
+279.292	0.0	response	254	139646	n/a	n/a	n/a	n/a	n/a
+279.86	0.0	cue	245	139930	central	n/a	n/a	n/a	n/a
+280.46	0.0	stimulus	135	140230	central	left	double	long	vertical
+281.252	0.0	response	255	140626	n/a	n/a	n/a	n/a	n/a
+282.276	0.0	cue	243	141138	left	n/a	n/a	n/a	n/a
+282.876	0.0	stimulus	40	141438	left	left	double	long	horizontal
+283.282	0.0	response	254	141641	n/a	n/a	n/a	n/a	n/a
+284.708	0.0	cue	245	142354	central	n/a	n/a	n/a	n/a
+285.208	0.0	stimulus	114	142604	central	left	double	short	horizontal
+285.924	0.0	response	255	142962	n/a	n/a	n/a	n/a	n/a
+287.04	0.0	cue	243	143520	left	n/a	n/a	n/a	n/a
+287.64	0.0	stimulus	44	143820	left	left	double	long	horizontal
+287.902	0.0	response	254	143951	n/a	n/a	n/a	n/a	n/a
+289.474	0.0	cue	244	144737	right	n/a	n/a	n/a	n/a
+289.974	0.0	stimulus	67	144987	right	right	double	short	vertical
+290.778	0.0	response	255	145389	n/a	n/a	n/a	n/a	n/a
+291.806	0.0	cue	245	145903	central	n/a	n/a	n/a	n/a
+292.406	0.0	stimulus	137	146203	central	left	double	long	vertical
+293.59	0.0	response	255	146795	n/a	n/a	n/a	n/a	n/a
+294.24	0.0	cue	244	147120	right	n/a	n/a	n/a	n/a
+294.838	0.0	stimulus	73	147419	right	right	single	long	vertical
+295.388	0.0	response	254	147694	n/a	n/a	n/a	n/a	n/a
+296.656	0.0	cue	244	148328	right	n/a	n/a	n/a	n/a
+297.254	0.0	stimulus	74	148627	right	right	single	long	horizontal
+297.84	0.0	response	254	148920	n/a	n/a	n/a	n/a	n/a
+299.086	0.0	cue	245	149543	central	n/a	n/a	n/a	n/a
+299.586	0.0	stimulus	165	149793	central	right	double	short	vertical
+300.988	0.0	response	254	150494	n/a	n/a	n/a	n/a	n/a
+301.42	0.0	cue	245	150710	central	n/a	n/a	n/a	n/a
+301.92	0.0	stimulus	116	150960	central	left	double	short	horizontal
+302.918	0.0	response	254	151459	n/a	n/a	n/a	n/a	n/a
+303.752	0.0	cue	243	151876	left	n/a	n/a	n/a	n/a
+304.354	0.0	stimulus	43	152177	left	left	double	long	vertical
+305.058	0.0	response	255	152529	n/a	n/a	n/a	n/a	n/a
+305.244	0.0	response	255	152622	n/a	n/a	n/a	n/a	n/a
+306.186	0.0	cue	243	153093	left	n/a	n/a	n/a	n/a
+306.686	0.0	stimulus	1	153343	left	left	single	short	vertical
+307.824	0.0	response	254	153912	n/a	n/a	n/a	n/a	n/a
+308.518	0.0	cue	245	154259	central	n/a	n/a	n/a	n/a
+309.118	0.0	stimulus	173	154559	central	right	single	long	vertical
+310.404	0.0	response	255	155202	n/a	n/a	n/a	n/a	n/a
+310.952	0.0	cue	245	155476	central	n/a	n/a	n/a	n/a
+311.55	0.0	stimulus	191	155775	central	right	double	long	vertical
+312.506	0.0	response	254	156253	n/a	n/a	n/a	n/a	n/a
+313.368	0.0	cue	245	156684	central	n/a	n/a	n/a	n/a
+313.966	0.0	stimulus	142	156983	central	left	double	long	horizontal
+314.586	0.0	response	255	157293	n/a	n/a	n/a	n/a	n/a
+315.8	0.0	cue	243	157900	left	n/a	n/a	n/a	n/a
+316.3	0.0	stimulus	23	158150	left	left	double	short	vertical
+317.156	0.0	response	255	158578	n/a	n/a	n/a	n/a	n/a
+318.132	0.0	cue	243	159066	left	n/a	n/a	n/a	n/a
+318.632	0.0	stimulus	18	159316	left	left	double	short	horizontal
+319.256	0.0	response	254	159628	n/a	n/a	n/a	n/a	n/a
+320.464	0.0	cue	245	160232	central	n/a	n/a	n/a	n/a
+320.964	0.0	stimulus	120	160482	central	left	double	short	horizontal
+321.874	0.0	response	255	160937	n/a	n/a	n/a	n/a	n/a
+321.882	0.0	response	255	160941	n/a	n/a	n/a	n/a	n/a
+322.796	0.0	cue	243	161398	left	n/a	n/a	n/a	n/a
+323.396	0.0	stimulus	32	161698	left	left	single	long	horizontal
+324.358	0.0	response	255	162179	n/a	n/a	n/a	n/a	n/a
+325.23	0.0	cue	244	162615	right	n/a	n/a	n/a	n/a
+325.73	0.0	stimulus	72	162865	right	right	double	short	horizontal
+326.562	0.0	response	255	163281	n/a	n/a	n/a	n/a	n/a
+327.546	0.0	cue	244	163773	right	n/a	n/a	n/a	n/a
+328.146	0.0	stimulus	94	164073	right	right	double	long	horizontal
+328.748	0.0	response	255	164374	n/a	n/a	n/a	n/a	n/a
+329.98	0.0	cue	245	164990	central	n/a	n/a	n/a	n/a
+330.578	0.0	stimulus	184	165289	central	right	double	long	horizontal
+331.95	0.0	response	255	165975	n/a	n/a	n/a	n/a	n/a
+332.412	0.0	cue	243	166206	left	n/a	n/a	n/a	n/a
+332.912	0.0	stimulus	16	166456	left	left	double	short	horizontal
+334.266	0.0	response	254	167133	n/a	n/a	n/a	n/a	n/a
+334.744	0.0	cue	243	167372	left	n/a	n/a	n/a	n/a
+335.244	0.0	stimulus	22	167622	left	left	double	short	horizontal
+336.136	0.0	response	254	168068	n/a	n/a	n/a	n/a	n/a
+337.078	0.0	cue	245	168539	central	n/a	n/a	n/a	n/a
+337.578	0.0	stimulus	111	168789	central	left	double	short	vertical
+338.548	0.0	response	254	169274	n/a	n/a	n/a	n/a	n/a
+339.41	0.0	cue	245	169705	central	n/a	n/a	n/a	n/a
+339.91	0.0	stimulus	166	169955	central	right	double	short	horizontal
+340.876	0.0	response	254	170438	n/a	n/a	n/a	n/a	n/a
+341.742	0.0	cue	245	170871	central	n/a	n/a	n/a	n/a
+342.31	0.0	stimulus	177	171155	central	right	single	long	vertical
+343.234	0.0	response	254	171617	n/a	n/a	n/a	n/a	n/a
+344.158	0.0	cue	243	172079	left	n/a	n/a	n/a	n/a
+344.658	0.0	stimulus	19	172329	left	left	double	short	vertical
+345.814	0.0	response	254	172907	n/a	n/a	n/a	n/a	n/a
+346.492	0.0	cue	243	173246	left	n/a	n/a	n/a	n/a
+346.992	0.0	stimulus	12	173496	left	left	single	short	horizontal
+348.048	0.0	response	254	174024	n/a	n/a	n/a	n/a	n/a
+348.824	0.0	cue	244	174412	right	n/a	n/a	n/a	n/a
+349.424	0.0	stimulus	82	174712	right	right	single	long	horizontal
+350.406	0.0	response	254	175203	n/a	n/a	n/a	n/a	n/a
+351.256	0.0	cue	245	175628	central	n/a	n/a	n/a	n/a
+351.856	0.0	stimulus	127	175928	central	left	single	long	vertical
+352.68	0.0	response	254	176340	n/a	n/a	n/a	n/a	n/a
+353.69	0.0	cue	243	176845	left	n/a	n/a	n/a	n/a
+354.29	0.0	stimulus	45	177145	left	left	double	long	vertical
+355.07	0.0	response	254	177535	n/a	n/a	n/a	n/a	n/a
+356.122	0.0	cue	245	178061	central	n/a	n/a	n/a	n/a
+356.722	0.0	stimulus	180	178361	central	right	single	long	horizontal
+357.978	0.0	response	255	178989	n/a	n/a	n/a	n/a	n/a
+358.538	0.0	cue	245	179269	central	n/a	n/a	n/a	n/a
+359.038	0.0	stimulus	102	179519	central	left	single	short	horizontal
+360.444	0.0	response	254	180222	n/a	n/a	n/a	n/a	n/a
+360.87	0.0	cue	245	180435	central	n/a	n/a	n/a	n/a
+361.47	0.0	stimulus	186	180735	central	right	double	long	horizontal
+362.36	0.0	response	255	181180	n/a	n/a	n/a	n/a	n/a
+363.302	0.0	cue	245	181651	central	n/a	n/a	n/a	n/a
+363.802	0.0	stimulus	163	181901	central	right	double	short	vertical
+364.748	0.0	response	254	182374	n/a	n/a	n/a	n/a	n/a
+365.636	0.0	cue	245	182818	central	n/a	n/a	n/a	n/a
+366.234	0.0	stimulus	124	183117	central	left	single	long	horizontal
+366.784	0.0	response	255	183392	n/a	n/a	n/a	n/a	n/a
+368.068	0.0	cue	245	184034	central	n/a	n/a	n/a	n/a
+368.568	0.0	stimulus	119	184284	central	left	double	short	vertical
+369.338	0.0	response	255	184669	n/a	n/a	n/a	n/a	n/a
+370.402	0.0	cue	244	185201	right	n/a	n/a	n/a	n/a
+371.0	0.0	stimulus	85	185500	right	right	double	long	vertical
+371.608	0.0	response	254	185804	n/a	n/a	n/a	n/a	n/a
+372.818	0.0	cue	244	186409	right	n/a	n/a	n/a	n/a
+373.416	0.0	stimulus	79	186708	right	right	single	long	vertical
+374.772	0.0	response	255	187386	n/a	n/a	n/a	n/a	n/a
+375.25	0.0	cue	245	187625	central	n/a	n/a	n/a	n/a
+375.85	0.0	stimulus	176	187925	central	right	single	long	horizontal
+376.6	0.0	response	255	188300	n/a	n/a	n/a	n/a	n/a
+377.682	0.0	cue	244	188841	right	n/a	n/a	n/a	n/a
+378.282	0.0	stimulus	87	189141	right	right	double	long	vertical
+378.84	0.0	response	254	189420	n/a	n/a	n/a	n/a	n/a
+380.114	0.0	cue	243	190057	left	n/a	n/a	n/a	n/a
+380.714	0.0	stimulus	26	190357	left	left	single	long	horizontal
+381.35	0.0	response	254	190675	n/a	n/a	n/a	n/a	n/a
+382.546	0.0	cue	244	191273	right	n/a	n/a	n/a	n/a
+383.046	0.0	stimulus	66	191523	right	right	double	short	horizontal
+383.8	0.0	response	254	191900	n/a	n/a	n/a	n/a	n/a
+384.88	0.0	cue	245	192440	central	n/a	n/a	n/a	n/a
+385.38	0.0	stimulus	159	192690	central	right	double	short	vertical
+386.706	0.0	response	254	193353	n/a	n/a	n/a	n/a	n/a
+387.212	0.0	cue	245	193606	central	n/a	n/a	n/a	n/a
+387.712	0.0	stimulus	150	193856	central	right	single	short	horizontal
+388.502	0.0	response	255	194251	n/a	n/a	n/a	n/a	n/a
+389.53	0.0	cue	244	194765	right	n/a	n/a	n/a	n/a
+390.128	0.0	stimulus	80	195064	right	right	single	long	horizontal
+391.048	0.0	response	254	195524	n/a	n/a	n/a	n/a	n/a
+391.962	0.0	cue	245	195981	central	n/a	n/a	n/a	n/a
+392.462	0.0	stimulus	107	196231	central	left	single	short	vertical
+393.186	0.0	response	255	196593	n/a	n/a	n/a	n/a	n/a
+394.294	0.0	cue	245	197147	central	n/a	n/a	n/a	n/a
+394.894	0.0	stimulus	138	197447	central	left	double	long	horizontal
+395.618	0.0	response	255	197809	n/a	n/a	n/a	n/a	n/a
+396.726	0.0	cue	244	198363	right	n/a	n/a	n/a	n/a
+397.226	0.0	stimulus	62	198613	right	right	double	short	horizontal
+397.848	0.0	response	254	198924	n/a	n/a	n/a	n/a	n/a
+399.058	0.0	cue	243	199529	left	n/a	n/a	n/a	n/a
+399.66	0.0	stimulus	39	199830	left	left	double	long	vertical
+400.24	0.0	response	254	200120	n/a	n/a	n/a	n/a	n/a
+401.492	0.0	cue	245	200746	central	n/a	n/a	n/a	n/a
+401.992	0.0	stimulus	97	200996	central	left	single	short	vertical
+403.09	0.0	response	254	201545	n/a	n/a	n/a	n/a	n/a
+403.808	0.0	cue	244	201904	right	n/a	n/a	n/a	n/a
+404.408	0.0	stimulus	81	202204	right	right	single	long	vertical
+405.472	0.0	response	254	202736	n/a	n/a	n/a	n/a	n/a
+406.242	0.0	cue	243	203121	left	n/a	n/a	n/a	n/a
+406.84	0.0	stimulus	48	203420	left	left	double	long	horizontal
+407.862	0.0	response	255	203931	n/a	n/a	n/a	n/a	n/a
+408.674	0.0	cue	244	204337	right	n/a	n/a	n/a	n/a
+409.174	0.0	stimulus	49	204587	right	right	single	short	vertical
+410.018	0.0	response	254	205009	n/a	n/a	n/a	n/a	n/a
+411.006	0.0	cue	245	205503	central	n/a	n/a	n/a	n/a
+411.606	0.0	stimulus	139	205803	central	left	double	long	vertical
+412.614	0.0	response	254	206307	n/a	n/a	n/a	n/a	n/a
+413.438	0.0	cue	243	206719	left	n/a	n/a	n/a	n/a
+413.938	0.0	stimulus	20	206969	left	left	double	short	horizontal
+414.798	0.0	response	255	207399	n/a	n/a	n/a	n/a	n/a
+415.77	0.0	cue	245	207885	central	n/a	n/a	n/a	n/a
+416.272	0.0	stimulus	146	208136	central	right	single	short	horizontal
+417.808	0.0	response	254	208904	n/a	n/a	n/a	n/a	n/a
+418.104	0.0	cue	244	209052	right	n/a	n/a	n/a	n/a
+418.704	0.0	stimulus	95	209352	right	right	double	long	vertical
+419.73	0.0	response	255	209865	n/a	n/a	n/a	n/a	n/a
+420.52	0.0	cue	245	210260	central	n/a	n/a	n/a	n/a
+421.12	0.0	stimulus	185	210560	central	right	double	long	vertical
+421.802	0.0	response	254	210901	n/a	n/a	n/a	n/a	n/a
+422.954	0.0	cue	245	211477	central	n/a	n/a	n/a	n/a
+423.552	0.0	stimulus	189	211776	central	right	double	long	vertical
+424.73	0.0	response	254	212365	n/a	n/a	n/a	n/a	n/a
+425.386	0.0	cue	244	212693	right	n/a	n/a	n/a	n/a
+425.886	0.0	stimulus	55	212943	right	right	single	short	vertical
+427.15	0.0	response	254	213575	n/a	n/a	n/a	n/a	n/a
+427.718	0.0	cue	243	213859	left	n/a	n/a	n/a	n/a
+428.318	0.0	stimulus	28	214159	left	left	single	long	horizontal
+429.0	0.0	response	254	214500	n/a	n/a	n/a	n/a	n/a
+430.15	0.0	cue	243	215075	left	n/a	n/a	n/a	n/a
+430.75	0.0	stimulus	42	215375	left	left	double	long	horizontal
+431.848	0.0	response	254	215924	n/a	n/a	n/a	n/a	n/a
+432.584	0.0	cue	244	216292	right	n/a	n/a	n/a	n/a
+433.084	0.0	stimulus	68	216542	right	right	double	short	horizontal
+433.966	0.0	response	255	216983	n/a	n/a	n/a	n/a	n/a
+434.9	0.0	cue	244	217450	right	n/a	n/a	n/a	n/a
+435.498	0.0	stimulus	88	217749	right	right	double	long	horizontal
+436.346	0.0	response	254	218173	n/a	n/a	n/a	n/a	n/a
+437.332	0.0	cue	245	218666	central	n/a	n/a	n/a	n/a
+437.93	0.0	stimulus	181	218965	central	right	double	long	vertical
+438.63	0.0	response	254	219315	n/a	n/a	n/a	n/a	n/a
+439.764	0.0	cue	245	219882	central	n/a	n/a	n/a	n/a
+440.264	0.0	stimulus	167	220132	central	right	double	short	vertical
+441.61	0.0	response	254	220805	n/a	n/a	n/a	n/a	n/a
+442.096	0.0	cue	245	221048	central	n/a	n/a	n/a	n/a
+442.596	0.0	stimulus	157	221298	central	right	double	short	vertical
+443.502	0.0	response	255	221751	n/a	n/a	n/a	n/a	n/a
+444.43	0.0	cue	244	222215	right	n/a	n/a	n/a	n/a
+444.93	0.0	stimulus	51	222465	right	right	single	short	vertical
+445.63	0.0	response	254	222815	n/a	n/a	n/a	n/a	n/a
+446.762	0.0	cue	243	223381	left	n/a	n/a	n/a	n/a
+447.262	0.0	stimulus	13	223631	left	left	double	short	vertical
+448.25	0.0	response	254	224125	n/a	n/a	n/a	n/a	n/a
+449.096	0.0	cue	245	224548	central	n/a	n/a	n/a	n/a
+449.694	0.0	stimulus	129	224847	central	left	single	long	vertical
+450.592	0.0	response	254	225296	n/a	n/a	n/a	n/a	n/a
+451.512	0.0	cue	243	225756	left	n/a	n/a	n/a	n/a
+452.112	0.0	stimulus	41	226056	left	left	double	long	vertical
+452.876	0.0	response	254	226438	n/a	n/a	n/a	n/a	n/a
+453.944	0.0	cue	245	226972	central	n/a	n/a	n/a	n/a
+454.542	0.0	stimulus	178	227271	central	right	single	long	horizontal
+455.242	0.0	response	255	227621	n/a	n/a	n/a	n/a	n/a
+456.376	0.0	cue	244	228188	right	n/a	n/a	n/a	n/a
+456.876	0.0	stimulus	52	228438	right	right	single	short	horizontal
+457.438	0.0	response	254	228719	n/a	n/a	n/a	n/a	n/a
+458.708	0.0	cue	244	229354	right	n/a	n/a	n/a	n/a
+459.308	0.0	stimulus	83	229654	right	right	single	long	vertical
+460.124	0.0	response	255	230062	n/a	n/a	n/a	n/a	n/a
+461.142	0.0	242	242	230571	n/a	n/a	n/a	n/a	n/a
